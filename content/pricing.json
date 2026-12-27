@@ -1,0 +1,146 @@
+{
+  "title": "Remove Al Labe Pricing — Free Cleaning, Pro from $5/mo",
+  "description": "Clean AI label metadata free, 30 files a month, no account. Pro is $5 a month or $50 a year for 2,000 files a month and batches of 100.",
+  "h1": "Pricing",
+  "heroText": "Every plan runs the same cleaner in your browser, and the free plan never expires. Pay only if you publish more than the free allowance covers.",
+  "ctas": [
+    {
+      "label": "Start free",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "The free plan is the same tool with a smaller monthly allowance. Pro adds volume and formats.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "For cleaning before an occasional post. 30 files a month, one file at a time. Photos in JPEG, PNG and WebP; video in MP4 and MOV. No account needed to start."
+        },
+        {
+          "title": "Pro yearly — $4.17 a month, billed $50 yearly",
+          "body": "Save 17% against paying monthly, for creators who publish every week. 2,000 files a month and up to 100 files in one job. Adds HEIC, TIFF and camera RAW (CR3, NEF, ARW). Your settings carry over between jobs."
+        },
+        {
+          "title": "Pro monthly — $5 a month",
+          "body": "The same 2,000 files a month, 100 files per job and Pro formats, without the yearly commitment. Cancel any time."
+        }
+      ]
+    },
+    {
+      "id": "plan-comparison",
+      "title": "What the plans differ in",
+      "body": "",
+      "table": {
+        "caption": "Free vs Pro",
+        "columns": [
+          "Free",
+          "Pro"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Files per month",
+              "30"
+            ],
+            "status": "working",
+            "recordKey": "cmp-usage",
+            "observedAt": "2026-12-01"
+          },
+          {
+            "cells": [
+              "Files per job",
+              "1"
+            ],
+            "status": "working",
+            "recordKey": "cmp-batch",
+            "observedAt": "2026-12-01"
+          },
+          {
+            "cells": [
+              "Photo formats",
+              "JPEG, PNG, WebP"
+            ],
+            "status": "working",
+            "recordKey": "cmp-formats",
+            "evidenceRefs": [
+              "ev_022"
+            ],
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://exiftool.org/"
+          },
+          {
+            "cells": [
+              "Saved settings",
+              "no"
+            ],
+            "status": "working",
+            "recordKey": "cmp-prefs",
+            "observedAt": "2026-12-01"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Payments",
+      "body": "Checkout is hosted by our payment provider. Card, Apple Pay, Google Pay and Link are accepted, and the checkout shows any tax that applies."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I cancel Pro?",
+      "answer": "Cancel any time from your account, or write to us through the [contact page](/contact/) if you cannot find it. Your plan stays active until the end of the period you paid for, then it does not renew."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Refunds follow the refund policy in our terms. If a charge went wrong, contact us within 14 days of it and we will sort it out."
+    },
+    {
+      "question": "Does the yearly plan renew automatically?",
+      "answer": "Yes, at $50 a year until you cancel. The charge and the date are shown at checkout before you pay."
+    },
+    {
+      "question": "What happens to my files when I upgrade?",
+      "answer": "Nothing changes. Cleaning runs on your device on every plan, so there are no stored files to move or delete."
+    },
+    {
+      "question": "Which payment methods work?",
+      "answer": "Card, Apple Pay, Google Pay and Link at the hosted checkout."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Remove Al Labe",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any (browser)",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "30 files a month"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "price": "5.00",
+        "priceCurrency": "USD",
+        "description": "2,000 files a month, 100 files per job, billed monthly"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro yearly",
+        "price": "50.00",
+        "priceCurrency": "USD",
+        "description": "2,000 files a month, 100 files per job, billed yearly"
+      }
+    ]
+  }
+}

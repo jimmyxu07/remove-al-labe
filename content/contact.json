@@ -1,0 +1,58 @@
+{
+  "title": "Contact Remove Al Labe",
+  "description": "Write to Remove Al Labe about a wrong result, a file that would not clean, a billing question or a privacy request. The form reaches the site's owner.",
+  "h1": "Contact",
+  "heroText": "This form goes straight to the site's owner. Tell us what happened and, if a file did not clean, what was in it.",
+  "ctas": [
+    {
+      "label": "Write to us",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages are one of these.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "A field you expected to be removed was still there, or the download would not open."
+        },
+        {
+          "title": "A file that would not clean",
+          "body": "A format we do not list, or a file the tool could not read."
+        },
+        {
+          "title": "Billing and your Pro plan",
+          "body": "A question about a subscription or a charge. Checkout itself is handled by our payment provider."
+        },
+        {
+          "title": "Privacy requests",
+          "body": "You want the account email we hold deleted, or a copy of it, as described in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "The more precise the message, the faster it can be acted on.",
+      "items": [
+        {
+          "title": "For a wrong result",
+          "body": "The file type and format, the field that survived the clean, and the result you expected."
+        },
+        {
+          "title": "For a billing question",
+          "body": "The date of the charge and the email on the account. Never send your card details."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "Two things sit outside this site. We cannot remove a label a platform placed on a post you already published; that label lives on the platform's side, and the platform's own tools are the way to change it. And we cannot give legal or forensic advice about a cleaned file. For the rules that govern using this site, see the [terms of service](/terms/)."
+    }
+  ]
+}

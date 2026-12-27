@@ -1,0 +1,222 @@
+{
+  "title": "Remove AI Label & Metadata Online Free | Remove Al Labe",
+  "description": "Remove AI labels and hidden metadata from photos and videos in your browser. Free, no sign-up, and your files never leave your device.",
+  "h1": "Remove AI Labels & Metadata Online Free — Remove Al Labe",
+  "heroText": "Drop in a photo or video and this browser-based metadata remover wipes the hidden AI label metadata from the file, then hands you a clean download. It works on this page, needs no account, and your files never leave your device.",
+  "ctas": [
+    {
+      "label": "Clean a file now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what Pro adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps, all of them on this page. Nothing is uploaded, so there is nothing to wait for.",
+      "steps": [
+        {
+          "title": "Drop your file in",
+          "body": "Drag a photo or video onto the tool, or pick it from your folder. Files up to 100 MB are read where they sit, on your own device."
+        },
+        {
+          "title": "See what is inside",
+          "body": "The scan lists what the file carries: EXIF camera data, GPS coordinates, XMP metadata and C2PA metadata, the Content Credentials that record how a file was made or edited."
+        },
+        {
+          "title": "Clean it",
+          "body": "One action rewrites the file without those fields. The image pixels and video frames are untouched; only the metadata is removed."
+        },
+        {
+          "title": "Download and check",
+          "body": "You get the cleaned file, and the tool re-scans it before you download so you can see the fields are gone."
+        }
+      ]
+    },
+    {
+      "id": "supported-files",
+      "title": "Supported files",
+      "body": "The free plan covers the formats creators publish most. Files never leave your device — the details are in the privacy policy.",
+      "table": {
+        "caption": "Formats and limits",
+        "columns": [
+          "File type",
+          "Formats",
+          "Plan"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Photos",
+              "JPEG, PNG, WebP",
+              "Free and Pro"
+            ],
+            "status": "working",
+            "recordKey": "fmt-photo-standard",
+            "evidenceRefs": [
+              "ev_022"
+            ],
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://exiftool.org/"
+          },
+          {
+            "cells": [
+              "Video",
+              "MP4, MOV — video metadata is stripped the same way",
+              "Free and Pro"
+            ],
+            "status": "working",
+            "recordKey": "fmt-video-standard",
+            "evidenceRefs": [
+              "ev_022"
+            ],
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://exiftool.org/"
+          },
+          {
+            "cells": [
+              "Pro photo formats",
+              "HEIC, TIFF and camera RAW (CR3, NEF, ARW)",
+              "Pro only"
+            ],
+            "status": "working",
+            "recordKey": "fmt-photo-pro",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://exiftool.org/"
+          },
+          {
+            "cells": [
+              "Batch size",
+              "Up to 100 files in one job",
+              "Pro only"
+            ],
+            "status": "working",
+            "recordKey": "fmt-batch-pro",
+            "observedAt": "2026-12-01"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "limitations",
+      "title": "What cleaning cannot do",
+      "body": "Honest limits, so you know what you are getting before you publish.",
+      "items": [
+        {
+          "title": "Labels on published posts stay",
+          "body": "A label a platform adds after you post lives on its servers, not in your file. Cleaning the file cannot remove it. Instagram lets you edit an AI label on an existing post from the post's own options."
+        },
+        {
+          "title": "Cleaning is not detection reversal",
+          "body": "The tool removes metadata. A platform that decides an image looks AI-generated from its pixels can still label it."
+        },
+        {
+          "title": "No forensic certificate",
+          "body": "You get a file whose metadata fields are verifiably empty. That is a metadata result, not a legal or forensic attestation."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Answers to what creators ask before their first clean. Each one is answered once here and nowhere else on the page."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is an AI label in a file?",
+      "answer": "A record some AI tools write into the file when they generate or edit an image. Most of it follows the C2PA standard for Content Credentials, an open specification backed by Adobe, Google, Meta, Microsoft and others, stored as c2pa metadata alongside EXIF and XMP fields. Removing it from the file takes the label out of the file itself. See the C2PA [Coalition's own description](https://c2pa.org/)."
+    },
+    {
+      "question": "Does this remove the Instagram AI label on my published post?",
+      "answer": "No. The label Instagram shows on a post was added on Instagram's servers after you uploaded, so it is not in your file and a metadata cleaner cannot reach it. To change it there, use Instagram's own option to edit AI label details on the post. Clean the file before you upload the next one."
+    },
+    {
+      "question": "Is it really free?",
+      "answer": "Yes. You can clean 30 files a month without an account or payment. The Pro plan raises that to 2,000 files a month and batches of 100 files, if you publish at that volume."
+    },
+    {
+      "question": "Does cleaning change how my photo or video looks?",
+      "answer": "No. The pixels and frames are left exactly as they are. Only the metadata blocks are rewritten, so the file you download looks identical and plays identically."
+    },
+    {
+      "question": "Do I need to install anything like ExifTool?",
+      "answer": "No. Command-line tools such as [ExifTool](https://exiftool.org/) can read and delete these same fields, but they need installing and some practice. Here you drop the file on a web page and download the cleaned result, with nothing to set up."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Remove Al Labe",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (browser)",
+        "offers": [
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "30 files a month, no account"
+          },
+          {
+            "@type": "Offer",
+            "price": "5.00",
+            "priceCurrency": "USD",
+            "name": "Pro"
+          },
+          {
+            "@type": "Offer",
+            "price": "50.00",
+            "priceCurrency": "USD",
+            "name": "Pro (yearly)"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is an AI label in a file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A record some AI tools write into the file when they generate or edit an image, usually following the C2PA standard for Content Credentials, stored as c2pa metadata alongside EXIF and XMP fields."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this remove the Instagram AI label on my published post?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. That label was added on Instagram's servers after upload. Use Instagram's own option to edit AI label details on the post."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. 30 files a month without an account. The Pro plan raises that to 2,000 files a month and batches of 100."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does cleaning change how my photo or video looks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only metadata blocks are rewritten; pixels and frames are untouched."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -24,6 +24,7 @@ type PlanCard = {
   note?: string;
   body: string;
   reco: boolean;
+  isFree?: boolean;
   cta?: Cta;
 };
 
@@ -76,12 +77,12 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
     const isFree = lower.includes("free");
     const cta = isFree ? freeCta : lower.includes("yearly") ? yearlyCta : monthlyCta;
     const showCta = !!cta && (isFree || billingOn);
-    return { ...card, cta: showCta ? cta : undefined };
+    return { ...card, isFree, cta: showCta ? cta : undefined };
   });
 
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main">
         <div className="ss-lines">
         <div className="ss-container">
@@ -109,6 +110,8 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
                       <a className={card.reco ? "ss-primary" : "ss-secondary"} href={card.cta.href}>
                         {card.cta.label}
                       </a>
+                    ) : !card.isFree ? (
+                      <span className="ss-plan-coming">Coming soon</span>
                     ) : null}
                   </article>
                 ))}
@@ -144,7 +147,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
         />
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

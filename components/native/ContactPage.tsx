@@ -38,7 +38,7 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
   );
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main">
         <div className="ss-lines">
         <div className="ss-container">
@@ -94,7 +94,7 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
         />
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

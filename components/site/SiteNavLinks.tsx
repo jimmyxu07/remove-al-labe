@@ -11,9 +11,9 @@ type NavLink = { label: string; href: string };
 
 const norm = (path: string) => (path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path);
 
-export function SiteNavLinks({ links }: { links: NavLink[] }) {
+export function SiteNavLinks({ links, currentPath }: { links: NavLink[]; currentPath?: string }) {
   const pathname = usePathname() ?? "/";
-  const here = norm(pathname);
+  const here = norm(currentPath ?? pathname);
   return (
     <ul className="rl-nav-list">
       {links.map((link) => (

@@ -125,7 +125,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
 
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main">
         <HeroTool id="tool" title={c.h1} intro={c.heroText} examples={<SampleBench t={t} />}>
           <MetadataCleaner t={t} />
@@ -140,7 +140,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           }
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

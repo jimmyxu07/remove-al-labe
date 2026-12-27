@@ -95,7 +95,7 @@ export function LegalDoc({ content, config }: NativeRouteProps) {
   const ctas = raw.ctas ?? [];
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main">
         <div className="ss-container">
           <header className="ss-page-head">
@@ -159,7 +159,7 @@ export function LegalDoc({ content, config }: NativeRouteProps) {
           }
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

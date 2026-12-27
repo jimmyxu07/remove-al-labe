@@ -1,38 +1,32 @@
+"use client";
+
 // The site's shared chrome: the header every page renders first and the
 // footer every page renders last. The look is this site's (graphite, one
 // mint accent); the geometry is the platform frame's (ss-header, ss-container,
 // ss-footer-columns). The skip link is the page's first focusable element.
 //
 // Free-first launch: no sign-in controls and no checkout anywhere (the header
-// right end stays empty until the owner enables accounts).
+// right end stays empty until the owner enables accounts). Both components
+// take the site's SiteConfig as a prop and render exactly what it names:
+// the header strip from config.nav, the brand mark from config.brandLogo,
+// the footer columns from config.footerGroups.
 
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Brand, Footer } from "@/components/Layout";
 import { SiteEvents } from "@/components/SiteEvents";
 import { uiStringsFor } from "@/lib/ui-strings";
-import config from "@/lib/site-config.json";
+import type { SiteConfig } from "@/lib/site-config";
 import { SiteNavLinks } from "./SiteNavLinks";
 
-type NavLink = { label: string; href: string };
-type FooterGroup = { title: string; links: NavLink[] };
+const norm = (path: string) => (path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path);
 
-const cfg = config as {
-  brandName?: string;
-  brandLogo?: string;
-  language?: string;
-  nav?: NavLink[];
-  footerGroups?: FooterGroup[];
-  footerNote?: string;
-};
-
-const brandName = cfg.brandName ?? "Remove Al Labe";
-const brandLogo = cfg.brandLogo;
-const language = cfg.language ?? "en";
-const nav = cfg.nav ?? [];
-const footerGroups = cfg.footerGroups ?? [];
-const footerNote = cfg.footerNote;
-
-export function SiteHeader() {
-  const t = uiStringsFor(language);
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
+  const t = uiStringsFor(config.language);
+  // The current path comes from the router so aria-current never depends on
+  // each page passing it; a page may still pass currentPath to override it.
+  const pathname = usePathname() ?? "/";
+  const here = norm(currentPath ?? pathname);
   return (
     <header className="ss-header" data-chrome="site">
       <SiteEvents />
@@ -40,33 +34,37 @@ export function SiteHeader() {
         {t["chrome.skip"]}
       </a>
       <div className="ss-container ss-header-row">
-        <Brand name={brandName} logo={brandLogo} href="/" />
+        <Brand
+          name={config.brandName}
+          logo={config.brandLogo ? <img className="brand-logo" src={config.brandLogo} alt="" width={32} height={32} /> : undefined}
+          href="/"
+        />
         <nav className="ss-header-nav" aria-label={t["chrome.primaryNav"]}>
-          <SiteNavLinks links={nav} />
+          <SiteNavLinks links={config.nav} currentPath={here} />
         </nav>
       </div>
     </header>
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ config }: { config: SiteConfig }) {
   const year = new Date().getFullYear();
   return (
     <Footer
       smallprint={
         <>
-          {footerNote ? <p>{footerNote}</p> : null}
-          <p>© {year} {brandName}</p>
+          {config.footerNote ? <p>{config.footerNote}</p> : null}
+          <p>© {year} {config.brandName}</p>
         </>
       }
     >
-      {footerGroups.map((group) => (
+      {(config.footerGroups ?? []).map((group) => (
         <div key={group.title}>
           <h3 className="rl-footer-head">{group.title}</h3>
           <ul className="rl-footer-list">
             {group.links.map((link) => (
               <li key={link.href}>
-                <a href={link.href}>{link.label}</a>
+                <Link href={link.href}>{link.label}</Link>
               </li>
             ))}
           </ul>

@@ -206,11 +206,11 @@ export function MetadataCleaner({ t }: { t: Strs }) {
         </p>
       ) : null}
       {run?.scan && run.scan.total > 0 && !run.cleaned ? (
-        <PrimaryAction aria-disabled={working ? "true" : undefined} onClick={primaryPress}>
+        <PrimaryAction aria-disabled={working ? "true" : undefined} onClick={primaryPress} data-jtbd-action="strip-ai-metadata">
           {working ? t["tool.cleaning"] : t["tool.cleanReady"]}
         </PrimaryAction>
       ) : !run ? (
-        <PrimaryAction hint={t["tool.notReadyHint"]} aria-disabled="true" onClick={primaryPress}>
+        <PrimaryAction hint={t["tool.notReadyHint"]} aria-disabled="true" onClick={primaryPress} data-jtbd-action="strip-ai-metadata">
           {t["tool.cleanNotReady"]}
         </PrimaryAction>
       ) : null}

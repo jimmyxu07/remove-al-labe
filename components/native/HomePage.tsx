@@ -106,6 +106,20 @@ export default function HomePage({ content, config }: NativeRouteProps) {
       nodes.push(
         <Section key={s.id} id={s.id} title={s.title} lead={s.body ? inline(s.body) : undefined}>
           <Points items={s.items.map((it) => ({ title: it.title, text: inline(it.body), key: it.title }))} />
+          {s.id === "limitations" ? (
+            <figure className="rl-strip" aria-label="What one clean removes from a file">
+              <span className="rl-strip-file">photo.jpg</span>
+              <span className="rl-strip-tags">
+                <s>EXIF camera data</s>
+                <s>GPS coordinates</s>
+                <s>XMP metadata</s>
+                <s>C2PA Content Credentials</s>
+              </span>
+              <span className="rl-strip-arrow" aria-hidden="true">→</span>
+              <span className="rl-strip-file">clean photo.jpg</span>
+              <span className="rl-strip-zero">metadata: none · pixels untouched</span>
+            </figure>
+          ) : null}
         </Section>
       );
       continue;

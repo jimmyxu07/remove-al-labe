@@ -56,6 +56,13 @@
 .rl-nav-list a:hover{color:var(--text)}
 .rl-nav-list a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--accent)}
 @media (max-width:640px){.rl-nav-list{gap:14px}}
+/* Phone: the brand name wraps between whole words instead of ellipsizing away
+   (the kit cuts it to a few letters at 320px — QA rendered-layout). Same
+   selector as the kit's narrow rule, so it wins on cascade order. */
+@container ss-header (width < 64rem){
+  .ss-header-row > a:first-child > span:not(.ss-brand-mark){white-space:normal;overflow-wrap:normal}
+}
+
 /* Phone: the nav wraps to one short row under the brand instead of squeezing */
 @container ss-nav (width < 60rem){
   .ss-header-row{flex-wrap:wrap;row-gap:2px;padding-block-end:10px}
@@ -200,3 +207,32 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .rl-price{font-size:40px;font-weight:700;line-height:1;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
 .rl-per{color:var(--text-muted);font-size:15px}
 .rl-billnote{color:var(--text-muted);font-size:15px;margin:0}
+
+/* ==== Shared reading rhythm and measure ==== */
+
+/* Duo columns are one band: their headings align on one line and the band's
+   room above comes from the section before it — one token — not from the
+   columns' own padding. */
+.rl-duo > .ss-section{padding-block:0}
+
+/* One measure for reading text and headings across the page: the kit caps
+   flow paragraphs at the measure but lets a section's heading run to the
+   lead width and a page head to the feature width; hold both to one line
+   length beside the paragraphs' measure. */
+.ss-head{max-inline-size:min(var(--ss-lead),var(--ss-measure))}
+.ss-page-head{max-inline-size:var(--ss-lead)}
+
+/* Steps read as cards, not a wall of long items */
+.rl-steps{gap:10px}
+.rl-steps li{background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
+
+/* Code-drawn figures: what one clean removes (home), how a message travels
+   (contact). Small, drawn in code, derived from the page's own facts. */
+.rl-strip,.rl-route{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0;background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px}
+.rl-route{max-inline-size:var(--ss-measure)}
+.rl-strip-file,.rl-route-step{display:inline-flex;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.rl-strip-tags{display:flex;flex-wrap:wrap;gap:6px}
+.rl-strip-tags s{text-decoration:line-through;text-decoration-thickness:2px;color:var(--text-muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:14px}
+.rl-strip-arrow,.rl-route-arrow{color:var(--accent);font-size:20px;font-weight:700}
+.rl-strip-zero{font-weight:600;color:var(--accent);font-size:15px}
+.rl-route figcaption{flex-basis:100%;margin:0;color:var(--text-muted);font-size:15px}

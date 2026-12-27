@@ -831,15 +831,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "live_payment_keys"
-    ],
-    "reviewPricing": true
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1048,5 +1039,14 @@
       ]
     }
   ],
-  "footerNote": "Remove Al Labe is an independent site run by its owner and is not affiliated with Instagram, Facebook, Adobe or any AI tool vendor. Cleaning removes metadata from your file; it does not certify what a file contains. Files never leave your device."
+  "footerNote": "Remove Al Labe is an independent site run by its owner and is not affiliated with Instagram, Facebook, Adobe or any AI tool vendor. Cleaning removes metadata from your file; it does not certify what a file contains. Files never leave your device.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "live_payment_keys"
+    ],
+    "reviewPricing": true
+  }
 }

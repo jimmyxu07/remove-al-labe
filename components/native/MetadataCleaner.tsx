@@ -5,8 +5,9 @@
 // file the visitor chose; nothing is uploaded. The engine is lib/metadata.ts.
 //
 // DOM contract (what QA and the event kit drive):
-// - ToolFrame's section carries data-operation="" and data-state (idle |
-//   working | success | error) and data-error on error;
+// - the tool's own section carries data-capability="strip-ai-metadata" and
+//   data-operation="file-transform" (the declared capability surface), plus
+//   data-state (idle | working | success | error) and data-error on error;
 // - the file input lives inside the drop zone's Choose-file label;
 // - the primary button is a real <button> (aria-disabled, never disabled,
 //   while not ready or working);
@@ -17,7 +18,8 @@
 //   answers by loading that exact file into the tool.
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Dropzone, PrimaryAction, ToolFrame } from "@/components/Layout";
+import { Dropzone, PrimaryAction } from "@/components/Layout";
+import { SiteEvents } from "@/components/SiteEvents";
 import {
   cleanMetadata,
   cleanedName,
@@ -274,13 +276,22 @@ export function MetadataCleaner({ t }: { t: Strs }) {
   }
 
   return (
-    <ToolFrame
+    <section
       id="cleaner"
-      label={t["tool.aria"]}
-      state={state}
-      error={error?.code}
-      input={input}
-      result={result}
-    />
+      aria-label={t["tool.aria"]}
+      className="ss-tool"
+      data-capability="strip-ai-metadata"
+      data-operation="file-transform"
+      data-state={state}
+      data-error={state === "error" ? error?.code : undefined}
+    >
+      <SiteEvents />
+      {input || result ? (
+        <div className="ss-tool-body" data-split={input && result ? "" : undefined}>
+          {input ? <div className="ss-tool-part">{input}</div> : null}
+          {result ? <div className="ss-tool-part">{result}</div> : null}
+        </div>
+      ) : null}
+    </section>
   );
 }

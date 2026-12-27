@@ -82,7 +82,18 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
           </Section>
         ) : null}
         {proseSections.map((s) => (
-          <Section key={s.id} id={s.id} title={s.title} lead={s.body ? inline(s.body) : undefined} />
+          <Section key={s.id} id={s.id} title={s.title} lead={s.body ? inline(s.body) : undefined}>
+            {s.id === "what-we-cannot-help-with" ? (
+              <figure className="rl-route">
+                <span className="rl-route-step">You describe it</span>
+                <span className="rl-route-arrow" aria-hidden="true">→</span>
+                <span className="rl-route-step">The form sends it</span>
+                <span className="rl-route-arrow" aria-hidden="true">→</span>
+                <span className="rl-route-step">The owner reads it</span>
+                <figcaption className="ss-small ss-muted">The form is the whole journey — and card details never belong in a message.</figcaption>
+              </figure>
+            ) : null}
+          </Section>
         ))}
         <Closing
           title={t["closing.title"]}

@@ -209,6 +209,17 @@
       "copyContractRef": "copy:1200158d93c1e958f1521167e968a781d512a3312cb7fa5a4a71182e6c090815",
       "verdict": "not_applicable",
       "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/remove-ai-label-and-metadata/",
+      "contentKey": "remove-ai-label-and-metadata",
+      "role": "guide",
+      "title": "Remove AI Label and Metadata from Photos — Field Guide",
+      "description": "See exactly which metadata fields your photo carries — EXIF, XMP, C2PA — and remove AI labels and metadata in your browser with a before-and-after check.",
+      "index": true,
+      "navLabel": "AI Label & Metadata",
+      "lastModified": "2026-12-27",
+      "canonical": "/remove-ai-label-and-metadata/"
     }
   ],
   "nav": [
@@ -219,6 +230,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "AI Label & Metadata",
+      "href": "/remove-ai-label-and-metadata/"
     }
   ],
   "navGroups": [],
@@ -1006,6 +1021,10 @@
         {
           "label": "Remove AI Label",
           "href": "/"
+        },
+        {
+          "label": "AI Label & Metadata guide",
+          "href": "/remove-ai-label-and-metadata/"
         },
         {
           "label": "Pricing",

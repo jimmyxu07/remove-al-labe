@@ -43,3 +43,160 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+
+/* ==== Remove Al Labe — site look on the platform frame ==== */
+
+/* Skip link: first focusable element on every page */
+.rl-skip{position:fixed;left:16px;top:-64px;z-index:90;background:var(--accent);color:var(--on-accent);border-radius:var(--radius);padding:10px 16px;font-weight:600;text-decoration:none;transition:top .12s ease}
+.rl-skip:focus-visible{top:12px}
+
+/* Header nav row */
+.rl-nav-list{display:flex;align-items:center;gap:26px;list-style:none;margin:0;padding:0}
+.rl-nav-list a{color:var(--text-muted);text-decoration:none;font-weight:500;padding:10px 2px;border-bottom:2px solid transparent}
+.rl-nav-list a:hover{color:var(--text)}
+.rl-nav-list a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--accent)}
+@media (max-width:640px){.rl-nav-list{gap:14px}}
+/* Phone: the nav wraps to one short row under the brand instead of squeezing */
+@container ss-nav (width < 60rem){
+  .ss-header-row{flex-wrap:wrap;row-gap:2px;padding-block-end:10px}
+  .ss-header-row > .ss-header-nav{display:flex;flex-basis:100%;margin-inline-start:0;min-inline-size:0}
+  .rl-nav-list{flex-wrap:wrap;gap:2px 18px}
+}
+
+/* Prose links */
+.ss-article a,.ss-section a{text-decoration:underline;text-underline-offset:3px}
+
+/* Tool working state: stage line + indeterminate progress */
+.rl-stage{display:flex;align-items:center;gap:12px;color:var(--text-muted);font-size:15px;min-height:26px;margin-top:14px}
+.rl-prog{position:relative;flex:0 1 260px;height:4px;border-radius:999px;background:var(--surface-alt);overflow:hidden}
+.rl-prog i{position:absolute;inset:0;background:var(--accent);border-radius:999px;transform-origin:left;animation:rl-prog 1.1s ease-in-out infinite}
+@keyframes rl-prog{0%{transform:scaleX(.08)}60%{transform:scaleX(.7)}100%{transform:scaleX(1)}}
+.rl-filename{font-size:15px;color:var(--text-muted);margin:10px 0 0;overflow-wrap:anywhere}
+.rl-filename strong{color:var(--text);font-weight:600}
+.rl-error{color:#ffb3b3;font-size:15px;margin:10px 0 0}
+
+/* Field tags enter on scan; struck off when cleaned */
+@keyframes rl-tag-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.rl-tag-in{animation:rl-tag-in .22s ease both}
+@keyframes rl-strike{from{text-decoration-color:transparent}to{text-decoration-color:currentColor}}
+.field-tag.removed{animation:rl-strike .4s ease both}
+.rl-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+
+/* Result arrival */
+@keyframes rl-rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.rl-rise{animation:rl-rise .28s ease both}
+
+/* File input inside the kit's Choose file label */
+.ss-file{position:relative}
+.ss-file input[type="file"]{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;cursor:pointer}
+
+/* FAQ rows: no native marker */
+.ss-faq-item summary{cursor:pointer}
+.ss-faq-item summary::-webkit-details-marker{display:none}
+
+/* Footer groups */
+.rl-footer-head{font-size:15px;color:var(--text-muted);font-weight:600;margin:0 0 12px}
+.rl-footer-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rl-footer-list a{color:var(--text-muted);text-decoration:none}
+.rl-footer-list a:hover{color:var(--text)}
+@media (max-width:640px){.ss-footer-columns{grid-template-columns:1fr}}
+
+/* Contact form */
+.rl-contact{display:grid;gap:16px;max-width:560px}
+.rl-contact .ss-field{display:grid;gap:6px;text-align:left}
+.rl-status{min-height:24px;font-size:15px;color:var(--text-muted);margin:6px 0 0}
+.rl-status.ok{color:var(--accent)}
+.rl-status.err{color:#ffb3b3}
+
+/* Sample bench below the tool */
+.rl-sample{display:grid;gap:20px;margin-top:20px}
+@media (min-width:800px){.rl-sample{grid-template-columns:1fr 1fr}}
+.rl-sample-panel{background:var(--surface-alt);border-radius:var(--radius);padding:16px;display:grid;gap:10px;align-content:start}
+.rl-sample-panel h4{margin:0;font-size:15px;color:var(--text-muted);font-weight:600}
+.rl-sample-img{width:100%;height:auto;border-radius:calc(var(--radius) - 4px);display:block}
+
+/* Figures line up */
+td{font-variant-numeric:tabular-nums}
+
+@media (prefers-reduced-motion:reduce){.rl-prog i,.rl-tag-in,.rl-rise,.field-tag.removed{animation:none}}
+/* ==== Remove Al Labe — turn-5: actions, tool results, docs, plans, contact ==== */
+
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.ss-muted{color:var(--text-muted)}
+
+/* Filled mint action as a link (closing, pricing, sample download) */
+a.ss-primary,.rl-download{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius-ctl,10px);font-weight:600;min-height:48px;padding:12px 28px;text-decoration:none;cursor:pointer}
+a.ss-primary:hover,.rl-download:hover{background:#46e2b0}
+a.ss-primary:active,.rl-download:active{background:#27b98a}
+a.ss-primary:focus-visible,.rl-download:focus-visible{outline:3px solid var(--text);outline-offset:2px}
+a.ss-primary[aria-disabled='true']{background:var(--surface-alt);color:var(--text-muted);cursor:not-allowed}
+
+/* Outline action as a link (hero CTAs, quieter plan cards) */
+a.ss-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;text-decoration:none}
+
+/* Visible focus on links and quiet controls */
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Quiet text action (clean another file, open the sample in the tool) */
+.ss-text-action{display:inline-flex;align-items:center;background:none;border:0;padding:10px 8px;min-height:44px;color:var(--text-muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit}
+.ss-text-action:hover{color:var(--text)}
+
+/* Drag-over answer: frame.css recolours the border; this fills the zone */
+.ss-drop[data-over]{border-style:solid;border-color:var(--accent);background:#2a3541}
+
+/* Tool input column + field-tag counts */
+.rl-in{display:grid;gap:14px;align-content:start}
+.field-tag b{color:var(--accent);font-weight:600}
+
+/* Zero chip + cleaned-file card */
+.rl-zero{display:inline-block;width:max-content;background:rgba(52,216,162,.14);color:var(--accent);border:1px solid rgba(52,216,162,.35);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.rl-filecard{display:grid;gap:12px;align-content:start;justify-items:start;background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.rl-filecard img{display:block;width:100%;height:auto;max-height:280px;object-fit:contain;border-radius:10px;background:#10141a}
+.rl-meta{overflow-wrap:anywhere}
+.rl-na{color:var(--text-muted)}
+
+.rl-privacy{text-align:center}
+
+/* Two-column band (steps beside the table; contact guidance) */
+.rl-duo{display:grid;gap:16px}
+@media (min-width:56em){.rl-duo{grid-template-columns:1fr 1fr;gap:24px}}
+
+/* Numbered steps */
+.rl-steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.rl-steps li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.rl-steps li>span{width:28px;height:28px;border-radius:999px;display:grid;place-items:center;background:var(--surface-alt);border:1px solid var(--line);color:var(--accent);font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:2px}
+.rl-steps p{margin:0}
+
+/* Sample bench (overrides the turn-3 block: section stacks, panels pair) */
+.rl-sample{display:grid;gap:16px;margin-top:8px}
+.rl-sample-grid{display:grid;gap:16px}
+@media (min-width:56em){.rl-sample-grid{grid-template-columns:1fr 1fr}}
+.rl-sample-panel{margin:0;background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:grid;gap:10px;align-content:start}
+.rl-sample-panel figcaption{font-size:15px;color:var(--text-muted);font-weight:600;margin:0}
+.rl-sample-panel img{display:block;width:100%;height:auto;border-radius:10px}
+
+/* Reading sections (legal + contact) */
+.rl-prose{max-width:72ch}
+
+/* Contact form */
+.rl-formcard{background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:14px;max-width:640px}
+.rl-field{display:grid;gap:6px;text-align:left}
+.rl-field label{font-weight:600;font-size:15px}
+.rl-field input,.rl-field textarea{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:12px 14px;font:inherit}
+.rl-field input{min-height:48px}
+.rl-field textarea{min-height:140px;resize:vertical}
+.rl-field input:focus-visible,.rl-field textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.rl-field input::placeholder,.rl-field textarea::placeholder{color:var(--text-muted)}
+
+/* Pricing plan cards */
+.rl-plans{display:grid;gap:16px}
+@media (min-width:56em){.rl-plans{grid-template-columns:repeat(3,1fr)}}
+.rl-plan{background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:grid;gap:12px;align-content:start}
+.rl-plan-reco{border:2px solid var(--accent)}
+.rl-plan h3{margin:0;font-size:20px}
+.rl-pricebox{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.rl-price{font-size:40px;font-weight:700;line-height:1;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
+.rl-per{color:var(--text-muted);font-size:15px}
+.rl-billnote{color:var(--text-muted);font-size:15px;margin:0}

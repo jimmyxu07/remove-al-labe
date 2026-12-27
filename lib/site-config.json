@@ -159,11 +159,11 @@
   {
     "path": "/cookies/",
     "contentKey": "cookies",
-    "title": "Cookie Notice | Remove Al Labe",
+    "title": "Cookie Policy — Remove Al Labe",
     "description": "Remove Al Labe uses only the cookies sign-in and checkout need. No advertising or tracking cookies.",
     "index": false,
     "canonical": "/cookies/",
-    "navLabel": "Cookie Notice | Remove Al Labe",
+    "navLabel": "Cookie Policy — Remove Al Labe",
     "routeArchetype": "legal",
     "indexPolicy": "noindex",
     "publicExposure": true,
@@ -822,7 +822,7 @@
   }
 ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"requiresAuth":true,"requiresBilling":false},
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"requiresAuth":false,"requiresBilling":false},
   "publicSalesAllowed": false,
   "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","live_payment_keys"],"reviewPricing":true},
   "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
@@ -1017,7 +1017,7 @@
         "href": "/terms/"
       },
       {
-        "label": "Cookie Notice",
+        "label": "Cookie Policy",
         "href": "/cookies/"
       },
       {

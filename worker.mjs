@@ -196,12 +196,38 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// The platform's auth kit answers first when it is bound (the unified-status
+// probe always; the auth routes once the owner's Google bridge exists). The
+// site's own /api layer (backend/api.mjs) answers the declared /api routes;
+// an unknown /api path falls through to the assets layer's HTML 404.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleApi } from "./backend/api.mjs";
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const kit = await handleShipsiteAuth(request, env).catch(() => null);
+    if (kit) return kit;
+    const requestPath = new URL(request.url).pathname;
+    if (requestPath === "/api" || requestPath.startsWith("/api/")) {
+      let api = null;
+      try {
+        api = await handleApi(request, env, ctx);
+      } catch (error) {
+        console.error("api_failed", requestPath, error && (error.stack || error.message || error));
+        api = new Response(JSON.stringify({ error: "server_error" }), { status: 500, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      }
+      if (api) {
+        const apiHeaders = new Headers(api.headers);
+        apiHeaders.set("X-Content-Type-Options", "nosniff");
+        apiHeaders.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+        if (env.SHIPSITE_ENVIRONMENT === "preview") apiHeaders.set("X-Robots-Tag", "noindex, nofollow");
+        return new Response(api.body, { status: api.status, statusText: api.statusText, headers: apiHeaders });
+      }
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

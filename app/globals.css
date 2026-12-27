@@ -152,6 +152,12 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 
 /* Drag-over answer: frame.css recolours the border; this fills the zone */
 .ss-drop[data-over]{border-style:solid;border-color:var(--accent);background:#2a3541}
+/* The upload zone reads as an entry point at rest: one tone step up from the page */
+.ss-drop{background:var(--surface-alt)}
+
+/* The tool's one primary action keeps its solid accent fill in every state;
+   the hint under it says what it is waiting for */
+.ss-action > .ss-primary[aria-disabled='true']{opacity:1}
 
 /* Tool input column + field-tag counts */
 .rl-in{display:grid;gap:14px;align-content:start}
@@ -197,12 +203,13 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .rl-field input:focus-visible,.rl-field textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
 .rl-field input::placeholder,.rl-field textarea::placeholder{color:var(--text-muted)}
 
-/* Pricing plan cards */
-.rl-plans{display:grid;gap:16px}
-@media (min-width:56em){.rl-plans{grid-template-columns:repeat(3,1fr)}}
+/* Pricing plan cards: stacked rows so each plan's body reads at the page's
+   measure (45-75 characters a line) instead of a narrow column */
+.rl-plans{display:grid;gap:16px;max-width:70ch}
 .rl-plan{background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:grid;gap:12px;align-content:start}
 .rl-plan-reco{border:2px solid var(--accent)}
 .rl-plan h3{margin:0;font-size:20px}
+.rl-plan-body{max-width:62ch}
 .rl-pricebox{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 .rl-price{font-size:40px;font-weight:700;line-height:1;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
 .rl-per{color:var(--text-muted);font-size:15px}

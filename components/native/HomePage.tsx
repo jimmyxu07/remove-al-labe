@@ -125,8 +125,34 @@ export default function HomePage({ content, config }: NativeRouteProps) {
       continue;
     }
     if (s.id === "faq") {
+      // The FAQ's aside gives the eye something to land on: the tool's own
+      // before → after, in its field categories, with the formats it takes
+      // and the privacy line. Approved tool strings only, no new copy.
       nodes.push(
-        <Section key={s.id} id={s.id} title={s.title} lead={s.body ? inline(s.body) : undefined}>
+        <Section
+          key={s.id}
+          id={s.id}
+          title={s.title}
+          lead={s.body ? inline(s.body) : undefined}
+          aside={
+            <div className="rl-faq-aside">
+              <figure className="rl-strip" aria-label={t["tool.aria"]}>
+                <span className="rl-strip-file">photo.jpg</span>
+                <span className="rl-strip-tags">
+                  {(["cat.exif", "cat.gps", "cat.xmp", "cat.c2pa", "cat.qt", "cat.software"] as const).map((k) => (
+                    <span key={k} className="field-tag">
+                      {t[k]}
+                    </span>
+                  ))}
+                </span>
+                <span className="rl-strip-arrow" aria-hidden="true">→</span>
+                <span className="rl-strip-file">clean photo.jpg</span>
+                <span className="rl-strip-zero">{t["tool.zeroChip"]}</span>
+              </figure>
+              <p className="ss-small ss-muted">{t["tool.dropFormats"]}</p>
+              <p className="ss-small ss-muted">{t["tool.privacy"]}</p>
+            </div>
+          }>
           <Faq items={faq.map((f) => ({ question: f.question, answer: inline(f.answer), key: f.question }))} />
         </Section>
       );

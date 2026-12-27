@@ -1,0 +1,16 @@
+{
+  "name": "Remove Al Labe",
+  "short_name": "Remove Al Labe",
+  "description": "Remove AI labels and metadata from photos and videos right in your browser. Free, no sign-up, and your files never leave your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#14181d",
+  "theme_color": "#14181d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

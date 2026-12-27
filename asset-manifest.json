@@ -1,0 +1,13 @@
+{
+  "available": [
+    "/images/entities/fmt-photo-standard.svg",
+    "/images/entities/fmt-video-standard.svg",
+    "/images/entities/fmt-photo-pro.svg",
+    "/images/entities/fmt-batch-pro.svg",
+    "/images/entities/cmp-usage.svg",
+    "/images/entities/cmp-batch.svg",
+    "/images/entities/cmp-formats.svg",
+    "/images/entities/cmp-prefs.svg"
+  ],
+  "missing": []
+}

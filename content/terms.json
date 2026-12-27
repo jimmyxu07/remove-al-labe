@@ -1,0 +1,34 @@
+{
+  "title": "Terms of Service | Remove Al Labe",
+  "description": "The rules for using Remove Al Labe: acceptable use, prohibited content, warranties and liability, termination and refunds.",
+  "h1": "Terms of Service",
+  "heroText": "The short version: use the tool on files you have the right to process, and the service is offered as it runs today.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the tool on files you own or have permission to process. You may not use it to process material that is unlawful, that is intimate imagery of a person who has not consented, that sexualises minors, that harasses or defames anyone, or that infringes someone else's rights."
+    },
+    {
+      "id": "violations",
+      "title": "Breaking these terms",
+      "body": "If you break these rules, we may suspend or close your account and refuse further service. Reports of misuse go through the [contact page](/contact/); we review each report and act on the ones that break these terms. Serious violations may be reported to the relevant authorities."
+    },
+    {
+      "id": "warranty-and-liability",
+      "title": "No warranty, and our liability",
+      "body": "The tool is provided as it is. It removes metadata fields and verifies they are gone, but we do not guarantee any particular outcome on a platform that labels content, and we do not give legal advice. To the extent the law allows, our liability to you is limited to what you paid us in the twelve months before the claim."
+    },
+    {
+      "id": "termination-and-refunds",
+      "title": "Ending your plan, and refunds",
+      "body": "You can cancel a paid plan at any time; it runs to the end of the period you paid for. Refunds follow the refund policy, and disputes go through the contact page."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "Remove Al Labe is an independent site run by its owner. It is not affiliated with, endorsed by or connected to Adobe, Google, Meta, TikTok, OpenAI or any other company or brand named on this site."
+    }
+  ]
+}

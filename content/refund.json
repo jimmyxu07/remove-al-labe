@@ -1,0 +1,101 @@
+{
+  "title": "Refunds & Cancellations | Remove Al Labe",
+  "description": "How refunds and cancellations work for Remove Al Labe Pro: when you can ask for your money back, how to request one, and when it arrives.",
+  "h1": "Refunds and cancellations",
+  "heroText": "This page explains when Remove Al Labe returns your money, how to ask for a refund, and what happens to your Pro plan when you cancel. It is written for buyers, and the contact form is the one channel that handles refund requests.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-you-bought",
+      "title": "What a paid plan is",
+      "body": "Remove Al Labe Pro is a subscription to a browser tool that removes the Facebook AI label from photos and videos and does a full strip of metadata such as Exif data, XMP metadata and other AI metadata from AI generated content. Nothing is shipped, downloaded as software, or installed: you buy a monthly or yearly allowance of 2,000 jobs with up to 100 files per job, and the work runs on our servers when you upload a file.",
+      "items": [
+        {
+          "title": "Monthly Pro",
+          "body": "$5 a month, billed each month, 2,000 jobs per month. Cancelling stops the next charge; you keep access until the paid month ends."
+        },
+        {
+          "title": "Yearly Pro",
+          "body": "$50 a year, billed once, the same 2,000 jobs per month. Cancelling stops the renewal; your plan runs to the end of the year you paid for."
+        }
+      ]
+    },
+    {
+      "id": "when-refunds-apply",
+      "title": "When you can get a refund",
+      "body": "We refund when the tool did not do what this site says it does, or when you were charged after you meant to cancel. Digital subscriptions are consumed as they are used, so we do not refund time you were able to use.",
+      "items": [
+        {
+          "title": "The tool failed",
+          "body": "A job did not remove the AI label, left photo metadata it should have stripped, or the result was unusable and our support could not fix it. We refund the current billing period."
+        },
+        {
+          "title": "An accidental charge",
+          "body": "You renewed or re-subscribed without meaning to, and you have not used the new period. We refund it in full."
+        },
+        {
+          "title": "Duplicate charge",
+          "body": "You were charged twice for the same period. We refund the extra charge, no questions asked."
+        },
+        {
+          "title": "What we do not refund",
+          "body": "Periods you used and are simply finished with, charges older than 60 days, and requests where the only complaint is that you no longer need the tool."
+        }
+      ]
+    },
+    {
+      "id": "how-to-request",
+      "title": "How to request one",
+      "body": "Refunds are handled by email through the contact form, because that is where the owner can see the payment reference. Three details make a request answerable in one pass.",
+      "steps": [
+        {
+          "title": "Write through the contact form",
+          "body": "Open the contact page and choose a refund as the subject. A message sent any other way may sit unseen."
+        },
+        {
+          "title": "Include three things",
+          "body": "The email address you paid with, the date and amount of the charge, and one sentence on what went wrong — for example, a file whose Exif data survived a job."
+        },
+        {
+          "title": "What happens next",
+          "body": "You get a first reply within two business days. Approved refunds are issued to the original payment method within 5 business days; your bank may take a few more days to show them."
+        }
+      ]
+    },
+    {
+      "id": "cancelling",
+      "title": "Cancelling your plan",
+      "body": "Cancelling is separate from refunds and needs no reason. You cancel from your account settings, or ask us through the contact form if you cannot sign in. From the moment you cancel, no further charge is made, and the months you already paid keep working until they run out. Cancelling does not delete anything you have already processed with the tool."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I get a refund after using my monthly allowance?",
+      "answer": "No. Once the paid period's jobs are available and usable, that period is considered delivered, so we refund only failed results, accidental renewals you have not used, and duplicate charges. If a specific job failed — a Facebook AI label it should have removed stayed on the file — describe it in the contact form and we will make it right."
+    },
+    {
+      "question": "Does cancelling give me money back for months I already paid?",
+      "answer": "Cancelling stops future charges only. If you want money back for a period you already paid and did not use, that is a refund request, not a cancellation: send it within 60 days of the charge through the contact form and we will refund an unused period."
+    },
+    {
+      "question": "I removed the AI label but the file still shows AI metadata in another tool. Is that covered?",
+      "answer": "Yes. If a job leaves detectable AI generated content markers — C2PA claims, camera Exif data, or XMP fields — that the tool says it strips, that is a failed result. Send the input file and the job date through the contact form and we will refund or reprocess it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refunds and cancellations",
+    "description": "Refund and cancellation policy for Remove Al Labe Pro.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Remove Al Labe"
+    }
+  }
+}

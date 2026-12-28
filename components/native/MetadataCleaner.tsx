@@ -205,7 +205,7 @@ export function MetadataCleaner({ t }: { t: Strs }) {
           {error.text}
         </p>
       ) : null}
-      {run?.scan && run.scan.total > 0 && !run.cleaned ? (
+      {run?.scan && !run.cleaned ? (
         <PrimaryAction aria-disabled={working ? "true" : undefined} onClick={primaryPress} data-jtbd-action="strip-ai-metadata">
           {working ? t["tool.cleaning"] : t["tool.cleanReady"]}
         </PrimaryAction>

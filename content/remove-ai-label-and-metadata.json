@@ -1,0 +1,122 @@
+{
+  "title": "Remove AI Label and Metadata from Photos — Field Guide",
+  "description": "See exactly which metadata fields your photo carries — EXIF, XMP, C2PA — and remove AI labels and metadata in your browser with a before-and-after check.",
+  "h1": "Remove AI Labels and Metadata from Your Photos",
+  "heroText": "AI tools often sign the files they touch: EXIF camera data, XMP editing tags and C2PA Content Credentials that record how an image was made. This guide shows you where those fields hide, how to list every one of them for your own photo, and how to clear them in one pass — with a re-scan that proves what was removed before you download.",
+  "ctas": [
+    {
+      "label": "Scan your photo now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "where-it-hides",
+      "title": "Where AI metadata hides in a photo",
+      "body": "AI metadata is not drawn on the image. It is stored inside the file itself, in tagged blocks that travel with the photo wherever it is uploaded, forwarded or embedded. Three families matter when you publish AI-assisted or AI-generated images.",
+      "items": [
+        {
+          "title": "EXIF — the camera block",
+          "body": "EXIF was built for cameras. It carries the capture date, the device or software that produced the file, exposure settings and often GPS coordinates. Photo libraries and some platforms read it eagerly, which is why a screenshot-lookalike export can still betray that it came out of an editing tool — and why your location can leak with a casual post."
+        },
+        {
+          "title": "XMP — the editing tags",
+          "body": "XMP is a flexible tag format that editing software writes freely. AI editors and generators use it to record the tool name, the model or preset involved, and an edit history. An AI-generated flag in XMP is one of the things classifiers look for when deciding whether to label a file as machine-made."
+        },
+        {
+          "title": "C2PA Content Credentials — the provenance chain",
+          "body": "C2PA is a signed record of how a file came to be: which application created or edited it and, increasingly, whether a generative model was involved. More generators attach Content Credentials by default, and more platforms check for them. Because the credentials are signed, an editor cannot quietly rewrite them — the field has to be stripped whole, which is what a cleaner does."
+        }
+      ]
+    },
+    {
+      "id": "the-tool",
+      "title": "List every field in your photo, in your browser",
+      "body": "The [cleaning tool on the home page](/) runs entirely in your browser: no account, and the file never leaves your device. Drop a photo in and the first scan lists every metadata field it found — EXIF entries, GPS data, XMP tags and C2PA Content Credentials — with the value of each. One action clears everything, and a second scan runs automatically before the download is offered, so you see the before-and-after side by side: which fields were found, and which were cleared."
+    },
+    {
+      "id": "how-to-remove",
+      "title": "How to remove AI labels and metadata, step by step",
+      "body": "The whole flow takes about a minute per photo, and the scan at each stage means you never clean blind. Video files follow the same flow, with the same scan, clear and re-scan on the video file's own metadata blocks.",
+      "items": [
+        {
+          "title": "1. Drop the photo in",
+          "body": "Open the [home page tool](/) and drag your file onto the drop area, or tap to pick it from your device. Nothing uploads — the reading and writing happen locally."
+        },
+        {
+          "title": "2. Read the field list",
+          "body": "The scan shows what the file actually carries: each EXIF field, each XMP tag, any C2PA credential, grouped and named. This is worth a real look rather than a glance — it tells you which AI tool left its mark and whether your GPS coordinates are in there."
+        },
+        {
+          "title": "3. Clean",
+          "body": "One action strips the listed fields from the file. Your pixels are not touched; only the metadata blocks are rewritten."
+        },
+        {
+          "title": "4. Check the re-scan",
+          "body": "Before a download is offered, the tool re-scans the cleaned file and shows the result next to the original field list. This is your verification step: the fields you saw in step 2 should no longer appear."
+        },
+        {
+          "title": "5. Download",
+          "body": "Save the cleaned file from the re-scan screen. What you download is the version the re-scan just checked, not a promise about a file you never inspected."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example, from scan to checked download",
+      "body": "Here is the flow on a photo exported straight from an AI image generator, using the kind of output the tool produces at each step.",
+      "items": [
+        {
+          "title": "What the first scan listed",
+          "body": "The scan found three blocks. EXIF carried a Software field naming the generator. XMP carried a CreatorTool tag and history entries recording the model and prompt run. C2PA carried a Content Credential whose recorded actions included a generative-AI creation step. No GPS data was present."
+        },
+        {
+          "title": "What the re-scan showed",
+          "body": "After cleaning, the re-scan of the same file listed no metadata fields at all: no EXIF, no XMP, no C2PA. The cleaned file is what the download button saves — the before-and-after on screen is the audit trail."
+        },
+        {
+          "title": "What this means for the AI label question",
+          "body": "The file-level signatures are gone. Whether a platform still labels the post is the next section's subject, and it depends on where the label is applied."
+        }
+      ]
+    },
+    {
+      "id": "who-reads-what",
+      "title": "Which apps and platforms read which fields",
+      "body": "Different readers look at different blocks, so it helps to know which field you are actually defending against before you publish.",
+      "items": [
+        {
+          "title": "Photo apps and galleries read EXIF",
+          "body": "Date, device and location come from EXIF. Cleaning it addresses the privacy side: your photo stops announcing when and where it was made and with what."
+        },
+        {
+          "title": "AI classifiers read XMP and C2PA",
+          "body": "Automated labeling systems weigh file signals like XMP edit history and C2PA Content Credentials alongside visual analysis. Cleaning the file removes the file-level signals, which is the part you control before publishing."
+        },
+        {
+          "title": "The honest limit of file cleaning",
+          "body": "Cleaning changes your file. It cannot remove a label a platform applied server-side to an already-published post — that label lives on the platform, not in your file, and no file tool reaches it. For labels applied after upload, the removal path runs through the platform's own controls."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does cleaning change image quality or dimensions?",
+      "answer": "No. Cleaning rewrites the metadata blocks and leaves the pixels exactly as they were — same resolution, same compression, same appearance."
+    },
+    {
+      "question": "Does cleaning also remove my GPS location?",
+      "answer": "Yes. GPS data is part of the EXIF block, so it appears in the scan like any other field and is cleared in the same pass."
+    },
+    {
+      "question": "Can I look at a photo's metadata without cleaning it?",
+      "answer": "Yes. The first scan is read-only — it lists every field and value it finds and changes nothing until you press clean. Many people use it just to check what a file carries before deciding."
+    },
+    {
+      "question": "The scan found no metadata. Is something wrong?",
+      "answer": "No. Some exports, especially resized or screenshot copies, arrive with the metadata already stripped. If the scan lists nothing, there is nothing to clear at the file level — the re-scan will simply confirm an already-clean file."
+    }
+  ]
+}

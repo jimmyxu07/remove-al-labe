@@ -132,7 +132,7 @@
   "faq": [
     {
       "question": "What is an AI label in a file?",
-      "answer": "A record some AI tools write into the file when they generate or edit an image. Most of it follows the C2PA standard for Content Credentials, an open specification backed by Adobe, Google, Meta, Microsoft and others, stored as c2pa metadata alongside EXIF and XMP fields. Removing it from the file takes the label out of the file itself. See the C2PA [Coalition's own description](https://c2pa.org/)."
+      "answer": "A record some AI tools write into the file when they generate or edit an image. Most of it follows the C2PA standard for Content Credentials, an open specification backed by Adobe, Google, Meta, Microsoft and others, stored as c2pa metadata alongside EXIF and XMP fields. Removing it from the file takes the label out of the file itself. See the C2PA [Coalition's own description](https://c2pa.org/), or the field guide to [removing AI labels and metadata](/remove-ai-label-and-metadata/) for which fields live where and which readers read them."
     },
     {
       "question": "Does this remove the Instagram AI label on my published post?",

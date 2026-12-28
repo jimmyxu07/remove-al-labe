@@ -1,0 +1,72 @@
+{
+  "title": "Remove AI Label on Facebook Before You Post",
+  "description": "Remove AI label from Facebook files before upload, then see why a label added after you post stays on Facebook's servers.",
+  "h1": "Clean the file before Facebook adds its own label",
+  "heroText": "Use the cleaner on this page on the file you still have, and read the result under it before you upload.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "file-versus-post-label",
+      "title": "A file mark is not the label on a live post",
+      "body": "People looking up remove ai label facebook are often holding two problems that only share a word. Separate them before you clean anything. The test is where you saw the wording. If a reader, or the cleaner on this page, showed it inside the photo or video, it is a file label. If you saw it only after the post was live, it is a label Facebook attached after publish. A screenshot of the post is neither a retrieval of that post label nor a stand-in for your original file. Later sections do not repeat this split under a field-guide heading or an Instagram heading.",
+      "items": [
+        {
+          "title": "Already in the photo or video",
+          "body": "A camera, an editor, or a generator wrote this into the file you still have. Those bytes can carry it if you leave it in place. You can read it and clear it while the file is still local, and you do not need a published post before that work makes sense."
+        },
+        {
+          "title": "Attached after publish",
+          "body": "This one shows on the published post. Reopening the camera-roll original will not display it as a metadata block, because the original does not absorb a label that Facebook attached to the post."
+        }
+      ]
+    },
+    {
+      "id": "fields-that-can-travel",
+      "title": "What this cleaner can show in the file",
+      "body": "This cleaner shows file fields, and only file fields. When they are present it can list EXIF, GPS, XMP, C2PA Content Credentials, and AI metadata. That is the set to expect under the tool. It is not a catalogue of what Facebook's servers read, and this page does not claim an unverified list of those server reads. The same fields can travel with an upload. They sit in the file, so posting the file unchanged sends them with the file. That is a reason to scan before you upload. It is not a statement about which of those fields a platform chooses to trust. Definitions stay in one place. What each family means is explained in the field guide at [/remove-ai-label-and-metadata/](/remove-ai-label-and-metadata/). Open that page for the definitions. Use this page to see whether the file you plan to post still has the fields. An empty scan means those blocks are not in the file you dropped. It is a file result only."
+    },
+    {
+      "id": "file-cleaner",
+      "title": "Scan, clean, and re-scan on this page",
+      "body": "The cleaner is embedded in this section, preset for a photo or video you intend to post on Facebook. The input is here, and it stays usable on a phone and on a desktop. Answers print below the tool: the scan list, then clean, then the re-scan, under the control that produced them. The pass stays on your device. Scan reads the blocks the file actually carries. Clean rewrites those metadata blocks. Re-scan reads the cleaned copy so the download is the copy just checked. Pixels are untouched. Frames are untouched. The picture looks the same, and a video is not given a new picture track by this pass. Drop your own file when you want a result for that file. There is no second cleaner on this page, and this cleaner does not publish the file to Facebook for you."
+    },
+    {
+      "id": "sample-before-after",
+      "title": "Before and after are the sample already in the cleaner",
+      "body": "Before and after on this page come from the cleaner's existing editable sample, not from a list written beside it. The before is the sample's first scan, as the tool prints it. The after is the re-scan of that same sample after clean, as the tool prints it. Both sit below the input. Do not look to this article for field values. It does not invent them, it does not introduce a new sample, and it does not describe a result the live tool is not already showing. If you need the names and the cleared state, read the tool. A written echo would only be a second account to reconcile. When the sample is replaced by your photo or video, the same rule applies. Your before is your scan. Your after is your re-scan. The sample only shows how this cleaner reports a file it already holds."
+    },
+    {
+      "id": "label-on-facebooks-servers",
+      "title": "A label added after you post stays on Facebook's servers",
+      "body": "A label Facebook adds after you post lives on Facebook's servers. It belongs to the post. Cleaning the local file cannot remove it. The cleaner has no connection to that post, so the state of your local copy — still tagged, or already stripped — does not edit the server label. What local cleaning can still be for is a file that has not been posted, or a new file you might upload later. That is a before-publish job. It does not reach back into a post that already carries Facebook's label. Uploading a cleaned file afterward would be a new upload, not a deletion of the label on the post that is already up. This section does not turn that boundary into steps inside Facebook."
+    },
+    {
+      "id": "when-the-file-is-not-enough",
+      "title": "When the label is not in your file",
+      "body": "When file cleaning cannot remove the label, use Facebook's own current help and follow what they document for the post you have. This page is not that help. It does not invent a help URL, a menu path, or a way to edit a live post. This site does not operate your account. It will not sign in, and it will not remove a label as you. A platform can still label from pixels. Clearing file fields does not speak for a visual check. The result you read under the cleaner is not a forensic certificate. It is a file read by this tool, not a finding about origin and not a prediction of review. Once the label exists only on the post, remove ai label from facebook is a Facebook help topic, not a second pass in this cleaner. If your file is for Instagram rather than Facebook, go to [/remove-ai-label-instagram/](/remove-ai-label-instagram/). That page is the Instagram case. This one does not copy it."
+    },
+    {
+      "id": "clean-the-next-file",
+      "title": "Clean the next file here",
+      "body": "Run the next photo or video through the same cleaner, still on this page. [Clean](#file-cleaner) it here, then read the answers below the tool before you upload. That is the action this page ends on: the tool's own verb, on this page, not a new offer and not another page. The site home is [/](/), if you want the cleaner without this Facebook note. For a file you have not posted to Facebook yet, you do not need to leave."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I paste a Facebook post URL instead of a file?",
+      "answer": "No. The cleaner accepts a photo or video from your device. It does not fetch a post, and a link is not a file scan."
+    },
+    {
+      "question": "Can this remove a label from someone else's Facebook post?",
+      "answer": "No. It never opens another person's post. You can only clean a file you already have on your device."
+    },
+    {
+      "question": "If the tool's list and a later post disagree, which one is the file result?",
+      "answer": "Treat the scan and the re-scan printed under the tool as the file result. This page will not overwrite that output with an account of what Facebook did after you published."
+    },
+    {
+      "question": "Does cleaning here bypass Facebook's detection or review?",
+      "answer": "No. Nothing on this page is a bypass of detection or review. The cleaner only rewrites metadata in a local file."
+    }
+  ]
+}

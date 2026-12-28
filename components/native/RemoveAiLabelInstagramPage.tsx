@@ -57,6 +57,10 @@ export default function RemoveAiLabelInstagramPage({ content, config }: NativeRo
                 <Faq
                   items={faq.map((f) => ({ question: f.question, answer: inline(f.answer), key: f.question }))}
                 />
+                <p className="ss-small ss-muted">
+                  Posting to Facebook instead?{" "}
+                  <a href="/remove-ai-label-facebook/">Clean the file before Facebook adds its own label</a>.
+                </p>
               </div>
             </section>
           ) : null}

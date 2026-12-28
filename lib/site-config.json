@@ -231,6 +231,17 @@
       "navLabel": "Instagram AI label",
       "lastModified": "2026-12-28",
       "canonical": "/remove-ai-label-instagram/"
+    },
+    {
+      "path": "/remove-ai-label-facebook/",
+      "contentKey": "remove-ai-label-facebook",
+      "role": "tool_variant",
+      "title": "Remove AI Label on Facebook Before You Post",
+      "description": "Remove AI label from Facebook files before upload, then see why a label added after you post stays on Facebook's servers.",
+      "index": true,
+      "navLabel": "Facebook",
+      "lastModified": "2026-12-28",
+      "canonical": "/remove-ai-label-facebook/"
     }
   ],
   "nav": [
@@ -249,6 +260,10 @@
     {
       "label": "Instagram AI label",
       "href": "/remove-ai-label-instagram/"
+    },
+    {
+      "label": "Facebook",
+      "href": "/remove-ai-label-facebook/"
     }
   ],
   "navGroups": [],
@@ -1040,6 +1055,10 @@
         {
           "label": "AI Label & Metadata guide",
           "href": "/remove-ai-label-and-metadata/"
+        },
+        {
+          "label": "Facebook",
+          "href": "/remove-ai-label-facebook/"
         },
         {
           "label": "Pricing",

@@ -72,6 +72,7 @@ export default function RemoveAiLabelGuidePage({ content, config }: NativeRouteP
                 <p className="ss-small ss-muted">
                   Coming from Instagram? The <a href="/remove-ai-label-instagram/">Instagram AI-label walkthrough</a>{" "}
                   covers the same clean-and-verify flow plus the label Instagram adds to a post after you publish it.
+                  Posting to Facebook instead? <a href="/remove-ai-label-facebook/">Clean the file before Facebook adds its own label</a>.
                 </p>
               </div>
             </section>

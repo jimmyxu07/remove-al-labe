@@ -1,0 +1,76 @@
+// The Facebook landing variant: the same browser tool embedded on the first
+// screen (the copy's "cleaner on this page" / "cleaner is embedded in this
+// section"), then the approved copy's sections in the same family as the
+// Instagram page — item galleries as equal-width Cards, FAQ rows, and a
+// closing action back to the tool on this page. No new look, no new dependency.
+
+import { Cards, Closing, Faq, HeroTool, inline } from "@/components/Layout";
+import { uiStringsFor } from "@/lib/ui-strings";
+import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import type { NativeRouteProps } from "./registry";
+import { MetadataCleaner } from "./MetadataCleaner";
+
+type Item = { title?: string; body?: string };
+type VariantSection = { id: string; title?: string; body?: string; items?: Item[] };
+type FaqEntryJson = { question: string; answer: string };
+
+export default function RemoveAiLabelFacebookPage({ content, config }: NativeRouteProps) {
+  const t = uiStringsFor(config.language);
+  const raw = content as unknown as {
+    h1: string;
+    heroText: string;
+    sections?: VariantSection[];
+    faq?: FaqEntryJson[];
+  };
+  const sections = raw.sections ?? [];
+  const faq = raw.faq ?? [];
+
+  return (
+    <>
+      <SiteHeader config={config} />
+      <main id="main">
+        <HeroTool id="tool" title={raw.h1} intro={raw.heroText}>
+          <MetadataCleaner t={t} />
+        </HeroTool>
+        <div className="ss-lines">
+          {sections.map((s) => (
+            <section key={s.id} id={s.id} className="ss-section">
+              <div className="ss-container">
+                {s.title ? <h2>{s.title}</h2> : null}
+                {s.body ? <div className="rl-prose">{inline(s.body)}</div> : null}
+                {s.items?.length ? (
+                  <Cards>
+                    {s.items.map((it) => (
+                      <article key={it.title ?? it.body}>
+                        {it.title ? <h3>{it.title}</h3> : null}
+                        {it.body ? <p>{inline(it.body)}</p> : null}
+                      </article>
+                    ))}
+                  </Cards>
+                ) : null}
+              </div>
+            </section>
+          ))}
+          {faq.length > 0 ? (
+            <section className="ss-section" id="faq">
+              <div className="ss-container">
+                <Faq
+                  items={faq.map((f) => ({ question: f.question, answer: inline(f.answer), key: f.question }))}
+                />
+              </div>
+            </section>
+          ) : null}
+          <Closing
+            title={t["closing.title"]}
+            action={
+              <a className="ss-primary" href="#tool">
+                {t["closing.action"]}
+              </a>
+            }
+          />
+        </div>
+      </main>
+      <SiteFooter config={config} />
+    </>
+  );
+}

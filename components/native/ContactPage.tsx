@@ -41,6 +41,7 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
       <SiteHeader config={config} />
       <main id="main">
         <div className="ss-lines">
+        <section className="ss-section" id="contact-intro">
         <div className="ss-container">
           <header className="ss-page-head">
             <h1>{raw.h1}</h1>
@@ -61,6 +62,7 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
             ) : null}
           </header>
         </div>
+        </section>
         <section className="ss-section" id="write">
           <div className="ss-container">
             <div className="rl-formcard">

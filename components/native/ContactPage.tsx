@@ -12,7 +12,7 @@ type Item = { title?: string; body?: string };
 type DocSection = { id: string; title?: string; body?: string; items?: Item[] };
 type Cta = { label: string; href: string; primary?: boolean };
 
-export default function ContactPage({ content, config }: NativeRouteProps) {
+export default function ContactPage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const raw = content as unknown as {
     h1: string;
@@ -45,6 +45,11 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
           <header className="ss-page-head">
             <h1>{raw.h1}</h1>
             <p className="ss-lede">{raw.heroText}</p>
+            {route.lastModified ? (
+              <p className="ss-small ss-muted">
+                Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
+              </p>
+            ) : null}
             {ctas.length > 0 ? (
               <p className="ss-cluster">
                 {ctas.map((cta) => (

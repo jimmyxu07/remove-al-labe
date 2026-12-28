@@ -44,6 +44,17 @@ function Duo({ stepsSec, tableSec }: { stepsSec: HomeSection; tableSec: HomeSect
             </li>
           ))}
         </ol>
+        {stepsSec.id === "how-it-works" ? (
+          <figure className="rl-desk">
+            <img
+              src="/images/desk-review.png"
+              alt="A creator at a desk reviewing a file's metadata tags before publishing"
+              width={960}
+              height={640}
+            />
+            <figcaption>Check the file on your own desk. The clean runs in this tab.</figcaption>
+          </figure>
+        ) : null}
       </Section>
       <Section id={tableSec.id} title={tableSec.title} lead={tableSec.body ? inline(tableSec.body) : undefined}>
         {tbl ? (

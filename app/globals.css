@@ -175,6 +175,9 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 /* Two-column band (steps beside the table; contact guidance) */
 .rl-duo{display:grid;gap:16px}
 @media (min-width:56em){.rl-duo{grid-template-columns:1fr 1fr;gap:24px}}
+.rl-desk{margin:0;display:grid;gap:8px;align-content:start}
+.rl-desk img{display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line)}
+.rl-desk figcaption{margin:0;color:var(--text-muted);font-size:15px}
 
 /* Numbered steps */
 .rl-steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}

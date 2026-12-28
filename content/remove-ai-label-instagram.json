@@ -2,7 +2,7 @@
   "title": "Remove AI Label on Instagram — Before & After You Post",
   "description": "Clean AI metadata from your file before posting to Instagram, then handle the label Instagram adds after you post using its own edit options.",
   "h1": "Remove the AI Label on Instagram",
-  "heroText": "Two different labels can mark your post as AI, in two different places: the tags written into your file before you upload, and the label Instagram adds after it publishes. The tool embedded below handles the first — drop your file in and it scans EXIF, GPS, XMP and C2PA in one step, cleans what it finds, then re-scans to verify — and it never leaves your device. The second label needs Instagram's own controls, which this page walks through.",
+  "heroText": "Two different labels can mark your post as AI, in two different places: the tags written into your file before you upload, and the label Instagram adds after it publishes. The tool embedded below handles the first — drop your file in and it scans EXIF, GPS, XMP and C2PA in one step, cleans what it finds, then re-scans to verify. Files never leave your device — the scan and the clean run in this tab. The second label needs Instagram's own controls, which this page walks through.",
   "ctas": [],
   "sections": [
     {

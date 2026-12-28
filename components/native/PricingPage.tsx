@@ -87,7 +87,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
         <div className="ss-lines">
         <div className="ss-container">
           <header className="ss-page-head">
-            <h1 className="text-display">{raw.h1}</h1>
+            <h1 className="text-5">{raw.h1}</h1>
             <p className="ss-lede">{raw.heroText}</p>
           </header>
         </div>

@@ -1,0 +1,99 @@
+{
+  "title": "Remove AI Label on Instagram — Before & After You Post",
+  "description": "Clean AI metadata from your file before posting to Instagram, then handle the label Instagram adds after you post using its own edit options.",
+  "h1": "Remove the AI Label on Instagram",
+  "heroText": "Two different labels can mark your post as AI, in two different places: the tags written into your file before you upload, and the label Instagram adds after it publishes. The tool embedded below handles the first — drop your file in and it scans EXIF, GPS, XMP and C2PA in one step, cleans what it finds, then re-scans to verify — and it never leaves your device. The second label needs Instagram's own controls, which this page walks through.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "clear-before-you-post",
+      "title": "Clear the label metadata before you post",
+      "body": "When Instagram decides whether to tag a post as AI-made, the file you hand it is one of the things it reads. That file is the only part of the process that is entirely yours — so it is the only part you can settle in advance.",
+      "items": [
+        {
+          "title": "What Instagram reads from the file",
+          "body": "AI editing tools and generators sign their output: EXIF records the software that made the file and often where, XMP tags carry the edit history, and C2PA Content Credentials are a signed record that can name a generative model outright. Any of these travelling inside your upload is a file-level signal pointing at AI."
+        },
+        {
+          "title": "The part you control in advance",
+          "body": "Once you press share, your file is copied onto Instagram's servers and processed there — nothing you do to your local copy afterwards reaches that version. A clean upload is therefore the only metadata step that happens entirely on your side of the button. If you want to see each of these field families explained field by field before you clean, the [field guide to AI labels and metadata](/remove-ai-label-and-metadata/) walks through where they hide."
+        }
+      ]
+    },
+    {
+      "id": "drop-and-scan",
+      "title": "Drop the file in and scan it",
+      "body": "The tool on this page is the same browser tool the site runs on its home page, set up here for exactly this job. There is nothing to install and nothing to configure — the flow below is the whole flow, and it works the same on a phone-sized screen as on a desktop.",
+      "items": [
+        {
+          "title": "1. Drop your photo in",
+          "body": "Drag the file you were about to post onto the tool above, or tap to pick it from your device. Nothing uploads — the reading happens right here."
+        },
+        {
+          "title": "2. Read the scan",
+          "body": "The first scan lists every metadata field it found, grouped and named with its value: each EXIF entry, any GPS coordinates, each XMP tag, any C2PA credential. This list tells you which AI tool signed your file and whether your location is in there."
+        },
+        {
+          "title": "3. A worked example",
+          "body": "On a photo exported straight from an AI generator, the scan typically finds an EXIF Software field naming the tool, XMP history entries recording the model run, and a C2PA Content Credential whose actions include a generative-AI step. Seeing your own file's version of that list is what turns cleaning from a guess into a check."
+        }
+      ]
+    },
+    {
+      "id": "clean-and-download",
+      "title": "Clean, download, and check the re-scan",
+      "body": "One action strips the listed fields from the file — your pixels are untouched, only the metadata blocks are rewritten — and the download is offered straight after, from the re-scan screen.",
+      "items": [
+        {
+          "title": "See the AI-label fields read zero",
+          "body": "Before the download appears, the tool automatically re-scans the cleaned file and shows the result next to the original list. Where the EXIF, XMP and C2PA entries stood, the re-scan now reads zero. The file you save is the one the re-scan just checked, so you post a version you have actually verified rather than a promise."
+        },
+        {
+          "title": "Post the cleaned version",
+          "body": "Upload the downloaded file to Instagram in place of the original. What reaches Instagram is the file the re-scan cleared — no metadata signals for the upload to carry along."
+        }
+      ]
+    },
+    {
+      "id": "label-after-posting",
+      "title": "The label Instagram adds after you post",
+      "body": "Sometimes a post gets an AI label even when the file was clean, because a second label exists in a second place: Instagram can apply its own AI-generated tag server-side, based on its own analysis. That label lives on Instagram's systems, attached to the published post — not inside your file.",
+      "items": [
+        {
+          "title": "Why no file cleaning can remove it",
+          "body": "Cleaning works on the file in your hands. A tag applied to the post after upload was never in your file to begin with, so no tool that touches files — this one or any other — can reach it. The path for that label runs through Instagram's own post options, next section."
+        }
+      ]
+    },
+    {
+      "id": "change-a-published-label",
+      "title": "Change or remove the label on a post you already published",
+      "body": "For a label on a live post, the fix is Instagram's own edit options — the path most guides skip, and the one you need when the label appeared after sharing.",
+      "items": [
+        {
+          "title": "Use the post's own menu",
+          "body": "Open the post, tap the three-dot menu, and choose the option to edit or remove the AI label. Instagram asks you to confirm the change, because once it is made, responsibility for how the content is presented is yours. The label on the post is updated without deleting or re-uploading anything."
+        }
+      ]
+    },
+    {
+      "id": "honest-limits",
+      "title": "What cleaning can't do, and what the paid tier adds",
+      "body": "Stated plainly: removing metadata does not stop Instagram from labelling an image as AI-generated if its own analysis of the pixels leads it there. Cleaning removes the file-level signals; it does not change how the image looks. What it guarantees is that your upload carries no AI tags of its own — everything Instagram decides after that is Instagram's. Cleaning here is free, and a subscription adds batch processing, wider video and format coverage, and priority email support — none of which is needed for a single file before a single post. When yours is ready, scan it in the tool above and post the re-scan-checked result."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does cleaning affect image quality or dimensions?",
+      "answer": "No. Only the metadata blocks are rewritten — the pixels, resolution and appearance stay exactly as they were."
+    },
+    {
+      "question": "Can I clean a video or Reel the same way?",
+      "answer": "Yes. Video files carry their own metadata blocks, and the tool runs the same scan, clean and re-scan flow on them."
+    },
+    {
+      "question": "Should I rely on Instagram stripping metadata during upload instead?",
+      "answer": "You can't verify what a platform does on its side. Cleaning the file yourself gives you a re-scan you have seen, which is the only check that happens before you press share."
+    }
+  ]
+}

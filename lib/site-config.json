@@ -220,6 +220,17 @@
       "navLabel": "AI Label & Metadata",
       "lastModified": "2026-12-27",
       "canonical": "/remove-ai-label-and-metadata/"
+    },
+    {
+      "path": "/remove-ai-label-instagram/",
+      "contentKey": "remove-ai-label-instagram",
+      "role": "landing_variant",
+      "title": "Remove AI Label on Instagram — Before & After You Post",
+      "description": "Clean AI metadata from your file before posting to Instagram, then handle the label Instagram adds after you post using its own edit options.",
+      "index": true,
+      "navLabel": "Instagram AI label",
+      "lastModified": "2026-12-28",
+      "canonical": "/remove-ai-label-instagram/"
     }
   ],
   "nav": [
@@ -234,6 +245,10 @@
     {
       "label": "AI Label & Metadata",
       "href": "/remove-ai-label-and-metadata/"
+    },
+    {
+      "label": "Instagram AI label",
+      "href": "/remove-ai-label-instagram/"
     }
   ],
   "navGroups": [],

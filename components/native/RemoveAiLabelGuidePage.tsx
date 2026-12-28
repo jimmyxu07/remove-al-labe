@@ -69,6 +69,10 @@ export default function RemoveAiLabelGuidePage({ content, config }: NativeRouteP
                 <Faq
                   items={faq.map((f) => ({ question: f.question, answer: inline(f.answer), key: f.question }))}
                 />
+                <p className="ss-small ss-muted">
+                  Coming from Instagram? The <a href="/remove-ai-label-instagram/">Instagram AI-label walkthrough</a>{" "}
+                  covers the same clean-and-verify flow plus the label Instagram adds to a post after you publish it.
+                </p>
               </div>
             </section>
           ) : null}

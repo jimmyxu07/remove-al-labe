@@ -1,6 +1,6 @@
 {
-  "title": "Terms of Service | Remove Al Labe",
-  "description": "The rules for using Remove Al Labe: acceptable use, prohibited content, warranties and liability, termination and refunds.",
+  "title": "Terms of Service | Remove AI Labels",
+  "description": "The rules for using Remove AI Labels: acceptable use, prohibited content, warranties and liability, termination and refunds.",
   "h1": "Terms of Service",
   "heroText": "The short version: use the tool on files you have the right to process, and the service is offered as it runs today.",
   "ctas": [],
@@ -28,7 +28,7 @@
     {
       "id": "non-affiliation",
       "title": "Independence",
-      "body": "Remove Al Labe is an independent site run by its owner. It is not affiliated with, endorsed by or connected to Adobe, Google, Meta, TikTok, OpenAI or any other company or brand named on this site."
+      "body": "Remove AI Labels is an independent site run by its owner. It is not affiliated with, endorsed by or connected to Adobe, Google, Meta, TikTok, OpenAI or any other company or brand named on this site."
     }
   ]
 }

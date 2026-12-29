@@ -1,7 +1,7 @@
 {
-  "title": "Remove AI Label & Metadata Online Free | Remove Al Labe",
+  "title": "Remove AI Label & Metadata Online Free | Remove AI Labels",
   "description": "Remove AI labels and hidden metadata from photos and videos in your browser. Free, no sign-up, and your files never leave your device.",
-  "h1": "Remove AI Labels & Metadata Online Free — Remove Al Labe",
+  "h1": "Remove AI Labels & Metadata Online Free — Remove AI Labels",
   "heroText": "Drop in a photo or video and this browser-based metadata remover wipes the hidden AI label metadata from the file, then hands you a clean download. It works on this page, needs no account, and your files never leave your device.",
   "ctas": [
     {
@@ -156,7 +156,7 @@
     "@graph": [
       {
         "@type": "WebApplication",
-        "name": "Remove Al Labe",
+        "name": "Remove AI Labels",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any (browser)",
         "offers": [

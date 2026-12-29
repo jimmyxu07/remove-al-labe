@@ -1,5 +1,5 @@
 {
-  "title": "Remove Al Labe Pricing — Free Cleaning, Pro from $5/mo",
+  "title": "Remove AI Labels Pricing — Free Cleaning, Pro from $5/mo",
   "description": "Clean AI label metadata free, 30 files a month, no account. Pro is $5 a month or $50 a year for 2,000 files a month and batches of 100.",
   "h1": "Pricing",
   "heroText": "Every plan runs the same cleaner in your browser, and the free plan never expires. Pay only if you publish more than the free allowance covers.",
@@ -116,7 +116,7 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Remove Al Labe",
+    "name": "Remove AI Labels",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Any (browser)",
     "offers": [

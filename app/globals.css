@@ -111,6 +111,9 @@
 /* Contact form */
 .rl-contact{display:grid;gap:16px;max-width:560px}
 .rl-contact .ss-field{display:grid;gap:6px;text-align:left}
+.rl-subscribe{display:grid;gap:6px;max-inline-size:28rem;margin-block-start:12px}
+.rl-subscribe label{font-size:15px;color:var(--text-muted)}
+.rl-subscribe input{min-inline-size:12rem;flex:1}
 .rl-status{min-height:24px;font-size:15px;color:var(--text-muted);margin:6px 0 0}
 .rl-status.ok{color:var(--accent)}
 .rl-status.err{color:#ffb3b3}
@@ -247,14 +250,18 @@ p,li{text-wrap:pretty}
    390px screen; give that column room for its words on one line. */
 table.data-table th:first-child{min-width:8.5rem}
 
-/* The closing band is a section too. Its own padding stacked on the section
-   before it is the odd 149px gap; the room between sections is one token,
-   which the previous section's padding already provides.
+/* The closing band is a section too. Its own bottom padding stacked on the
+   section before it is the odd 149px gap; the room below is one token, which
+   the container's bottom padding already provides.
    A band spans the full line, so its container starts one gutter left of
    every other block. Redraw the lines inside that container so its text
-   starts on the content edge those blocks share. */
-.ss-closing.ss-band{padding-block:0}
-.ss-lines.ss-closing > .ss-container{grid-column:content;padding-block:0 var(--ss-section)}
+   starts on the content edge those blocks share.
+   The kit paints a band from the section edge and zeroes a heading's margin,
+   so a heading that starts a band sits on the background change. The room is
+   padding on that section, measured from its own edge. */
+.ss-section.ss-lines.ss-band{padding-block-start:var(--space-m)}
+.ss-closing.ss-band{padding-block-end:0}
+.ss-lines.ss-closing > .ss-container{grid-column:content;padding-block-end:var(--ss-section)}
 
 /* A page head that is a direct child of the lines sits on the feature line,
    one gutter left of every Section container (those sections draw their own

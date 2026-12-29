@@ -18,6 +18,7 @@ import { SiteEvents } from "@/components/SiteEvents";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { SiteConfig } from "@/lib/site-config";
 import { SiteNavLinks } from "./SiteNavLinks";
+import { SubscribeForm } from "./SubscribeForm";
 
 const norm = (path: string) => (path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path);
 
@@ -49,6 +50,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
 
 export function SiteFooter({ config }: { config: SiteConfig }) {
   const year = new Date().getFullYear();
+  const t = uiStringsFor(config.language);
   return (
     <Footer
       smallprint={
@@ -58,6 +60,10 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
         </>
       }
     >
+      <div>
+        <h3 className="rl-footer-head">{t["subscribe.button"]}</h3>
+        <SubscribeForm t={t} id="footer-subscribe" />
+      </div>
       {(config.footerGroups ?? []).map((group) => (
         <div key={group.title}>
           <h3 className="rl-footer-head">{group.title}</h3>

@@ -155,6 +155,41 @@ export async function handleApi(request, env, ctx) {
     return json({ ok: true });
   }
 
+  if (path === "/api/_site/subscribe") {
+    if (method === "GET") return redirect("/");
+    if (method !== "POST") return json({ error: "method_not_allowed" }, 405);
+    if (!db) return json({ error: "storage_unavailable" }, 503);
+    const body = await readJson(request, 2000);
+    if (!body || typeof body !== "object") return json({ error: "invalid_input" }, 400);
+    const email = typeof body.email === "string" ? body.email.trim().slice(0, 320).toLowerCase() : "";
+    if (!EMAIL.test(email)) return json({ error: "invalid_input", fields: ["email"] }, 400);
+    const ipHash = await ipHashFor(request, env);
+    const now = Date.now();
+    const recent = await db
+      .prepare("SELECT window_start_ms, count FROM shipsite_contact_rate WHERE ip_hash = ?")
+      .bind(ipHash)
+      .first();
+    if (recent && now - Number(recent.window_start_ms) < RATE_WINDOW_MS && Number(recent.count) >= RATE_MAX) {
+      return json({ error: "rate_limited" }, 429);
+    }
+    if (!recent || now - Number(recent.window_start_ms) >= RATE_WINDOW_MS) {
+      await db
+        .prepare(
+          "INSERT INTO shipsite_contact_rate (ip_hash, window_start_ms, count) VALUES (?, ?, 1) " +
+            "ON CONFLICT (ip_hash) DO UPDATE SET window_start_ms = excluded.window_start_ms, count = 1"
+        )
+        .bind(ipHash, now)
+        .run();
+    } else {
+      await db.prepare("UPDATE shipsite_contact_rate SET count = count + 1 WHERE ip_hash = ?").bind(ipHash).run();
+    }
+    await db
+      .prepare("INSERT INTO shipsite_subscribers (email, created_at) VALUES (?, ?) ON CONFLICT (email) DO NOTHING")
+      .bind(email, new Date().toISOString())
+      .run();
+    return json({ ok: true });
+  }
+
   if (path === "/api/_site/events" && method === "POST") {
     const body = await readJson(request, 60000);
     const rows = body && Array.isArray(body.events) ? body.events : body && body.name ? [body] : null;
@@ -188,7 +223,7 @@ export async function handleApi(request, env, ctx) {
   // Known API paths answered with the wrong method get JSON; an unknown /api
   // path is not an API route: fall through to the assets layer, whose 404
   // page answers a visitor with the site's normal HTML 404.
-  if (path.startsWith("/api/auth/") || path.startsWith("/api/pay/") || path === "/api/_site/events" || path === "/api/_site/contact") {
+  if (path.startsWith("/api/auth/") || path.startsWith("/api/pay/") || path === "/api/_site/events" || path === "/api/_site/contact" || path === "/api/_site/subscribe") {
     return json({ error: "method_not_allowed" }, 405);
   }
   return null;

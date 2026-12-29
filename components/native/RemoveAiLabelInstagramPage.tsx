@@ -14,7 +14,7 @@ type Item = { title?: string; body?: string };
 type VariantSection = { id: string; title?: string; body?: string; items?: Item[] };
 type FaqEntryJson = { question: string; answer: string };
 
-export default function RemoveAiLabelInstagramPage({ content, config }: NativeRouteProps) {
+export default function RemoveAiLabelInstagramPage({ content, config, route }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const raw = content as unknown as {
     h1: string;
@@ -32,6 +32,13 @@ export default function RemoveAiLabelInstagramPage({ content, config }: NativeRo
         <HeroTool id="tool" title={raw.h1} intro={raw.heroText}>
           <MetadataCleaner t={t} />
         </HeroTool>
+        {route.lastModified ? (
+          <div className="ss-container">
+            <p className="ss-page-head ss-small ss-muted">
+              Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
+            </p>
+          </div>
+        ) : null}
         <div className="ss-lines">
           {sections.map((s) => (
             <section key={s.id} id={s.id} className="ss-section">

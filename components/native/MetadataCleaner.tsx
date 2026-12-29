@@ -20,6 +20,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Dropzone, PrimaryAction } from "@/components/Layout";
 import { SiteEvents } from "@/components/SiteEvents";
+import { SubscribeForm } from "@/components/site/SubscribeForm";
 import {
   cleanMetadata,
   cleanedName,
@@ -246,6 +247,7 @@ export function MetadataCleaner({ t }: { t: Strs }) {
                 {t["tool.again"]}
               </button>
             </div>
+            <SubscribeForm t={t} id="result-subscribe" />
           </div>
         </div>
       );

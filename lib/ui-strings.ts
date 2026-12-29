@@ -82,6 +82,14 @@ const primary = {
   "contact.fail": "The message could not be sent. Try again in a moment.",
   "contact.rate": "Too many messages right now. Try again in a minute.",
 
+  // Email signup (footer and result). Collects only; no mail is sent until a sender is connected.
+  "subscribe.label": "Email for updates",
+  "subscribe.button": "Subscribe",
+  "subscribe.sending": "Saving…",
+  "subscribe.ok": "Saved. We will email you only after a sender is connected, and every note will include unsubscribe.",
+  "subscribe.invalid": "Enter a valid email address.",
+  "subscribe.fail": "Could not save that address. Try again in a moment.",
+
   // Closing action (the page ends back at the tool)
   "closing.title": "Remove the AI label from your next file",
   "closing.action": "Clean a file now",

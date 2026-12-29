@@ -1,8 +1,8 @@
 {
-  "title": "Refunds & Cancellations | Remove Al Labe",
-  "description": "How refunds and cancellations work for Remove Al Labe Pro: when you can ask for your money back, how to request one, and when it arrives.",
+  "title": "Refunds & Cancellations | Remove AI Labels",
+  "description": "How refunds and cancellations work for Remove AI Labels Pro: when you can ask for your money back, how to request one, and when it arrives.",
   "h1": "Refunds and cancellations",
-  "heroText": "This page explains when Remove Al Labe returns your money, how to ask for a refund, and what happens to your Pro plan when you cancel. It is written for buyers, and the contact form is the one channel that handles refund requests.",
+  "heroText": "This page explains when Remove AI Labels returns your money, how to ask for a refund, and what happens to your Pro plan when you cancel. It is written for buyers, and the contact form is the one channel that handles refund requests.",
   "ctas": [
     {
       "label": "Request a refund",
@@ -14,7 +14,7 @@
     {
       "id": "what-you-bought",
       "title": "What a paid plan is",
-      "body": "Remove Al Labe Pro is a subscription to a browser tool that removes the Facebook AI label from photos and videos and does a full strip of metadata such as Exif data, XMP metadata and other AI metadata from AI generated content. Nothing is shipped, downloaded as software, or installed: you buy a monthly or yearly allowance of 2,000 jobs with up to 100 files per job, and the work runs on our servers when you upload a file.",
+      "body": "Remove AI Labels Pro is a subscription to a browser tool that removes the Facebook AI label from photos and videos and does a full strip of metadata such as Exif data, XMP metadata and other AI metadata from AI generated content. Nothing is shipped, downloaded as software, or installed: you buy a monthly or yearly allowance of 2,000 jobs with up to 100 files per job, and the work runs on our servers when you upload a file.",
       "items": [
         {
           "title": "Monthly Pro",
@@ -92,10 +92,10 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Refunds and cancellations",
-    "description": "Refund and cancellation policy for Remove Al Labe Pro.",
+    "description": "Refund and cancellation policy for Remove AI Labels Pro.",
     "publisher": {
       "@type": "Organization",
-      "name": "Remove Al Labe"
+      "name": "Remove AI Labels"
     }
   }
 }

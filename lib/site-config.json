@@ -1,7 +1,7 @@
 {
-  "title": "Remove Al Labe — Free AI Label & Metadata Remover",
+  "title": "Remove AI Labels — Free AI Label & Metadata Remover",
   "description": "Remove AI labels and metadata from photos and videos right in your browser. Free, no sign-up, and your files never leave your device.",
-  "brandName": "Remove Al Labe",
+  "brandName": "Remove AI Labels",
   "domain": "remove-al-labe.shipsite-preview.dev",
   "language": "en",
   "locales": [],
@@ -9,7 +9,7 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Remove AI Label & Metadata Online Free | Remove Al Labe",
+      "title": "Remove AI Label & Metadata Online Free | Remove AI Labels",
       "description": "Remove AI labels and hidden metadata from photos and videos in your browser. Free, no sign-up, and your files never leave your device.",
       "index": true,
       "canonical": "/",
@@ -47,8 +47,8 @@
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "Contact Remove Al Labe",
-      "description": "Write to Remove Al Labe about a result that looks wrong, a file that would not clean, a billing question or a privacy request. The form on this page reaches the site's owner.",
+      "title": "Contact Remove AI Labels",
+      "description": "Write to Remove AI Labels about a result that looks wrong, a file that would not clean, a billing question or a privacy request. The form on this page reaches the site's owner.",
       "index": true,
       "canonical": "/contact/",
       "navLabel": "Contact",
@@ -75,8 +75,8 @@
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "Privacy Policy | Remove Al Labe",
-      "description": "What Remove Al Labe handles: files that never leave your device, the account email, and payment records held by the payment provider.",
+      "title": "Privacy Policy | Remove AI Labels",
+      "description": "What Remove AI Labels handles: files that never leave your device, the account email, and payment records held by the payment provider.",
       "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -103,8 +103,8 @@
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "Terms of Service | Remove Al Labe",
-      "description": "The rules for using Remove Al Labe: acceptable use, prohibited content, warranties and liability, termination and refunds.",
+      "title": "Terms of Service | Remove AI Labels",
+      "description": "The rules for using Remove AI Labels: acceptable use, prohibited content, warranties and liability, termination and refunds.",
       "index": false,
       "canonical": "/terms/",
       "navLabel": "Terms",
@@ -131,11 +131,11 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "Remove Al Labe Pricing — Free Cleaning, Pro from $5/mo",
+      "title": "Remove AI Labels Pricing — Free Cleaning, Pro from $5/mo",
       "description": "Clean AI label metadata free, 30 files a month, no account. Pro is $5 a month or $50 a year for 2,000 files a month and batches of 100.",
       "index": true,
       "canonical": "/pricing/",
-      "navLabel": "Remove Al Labe Pricing — Free Cleaning, Pro from $5/mo",
+      "navLabel": "Remove AI Labels Pricing — Free Cleaning, Pro from $5/mo",
       "routeArchetype": "pricing",
       "indexPolicy": "index",
       "publicExposure": true,
@@ -159,11 +159,11 @@
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Cookie Policy — Remove Al Labe",
-      "description": "Remove Al Labe uses only the cookies sign-in and checkout need. No advertising or tracking cookies.",
+      "title": "Cookie Policy — Remove AI Labels",
+      "description": "Remove AI Labels uses only the cookies sign-in and checkout need. No advertising or tracking cookies.",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "Cookie Policy — Remove Al Labe",
+      "navLabel": "Cookie Policy — Remove AI Labels",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -186,11 +186,11 @@
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "Refunds & Cancellations | Remove Al Labe",
-      "description": "How refunds and cancellations work for Remove Al Labe Pro: when you can ask for your money back, how to request one, and when it arrives.",
+      "title": "Refunds & Cancellations | Remove AI Labels",
+      "description": "How refunds and cancellations work for Remove AI Labels Pro: when you can ask for your money back, how to request one, and when it arrives.",
       "index": false,
       "canonical": "/refund/",
-      "navLabel": "Refunds & Cancellations | Remove Al Labe",
+      "navLabel": "Refunds & Cancellations | Remove AI Labels",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -1110,7 +1110,9 @@
       ]
     }
   ],
-  "footerNote": "Remove Al Labe is an independent site run by its owner and is not affiliated with Instagram, Facebook, Adobe or any AI tool vendor. Cleaning removes metadata from your file; it does not certify what a file contains. Files never leave your device.",
+  "footerNote": "Remove AI Labels is an independent site run by its owner and is not affiliated with Instagram, Facebook, Adobe or any AI tool vendor. Cleaning removes metadata from your file; it does not certify what a file contains. Files never leave your device.",
+  "attribution": false,
+  "contactEmail": "hello@removeailabel.site",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1120,6 +1122,5 @@
     ],
     "reviewPricing": true
   },
-  "attribution": false,
   "googleSiteVerification": "FNtWb-QY1PGThTc8dTAVAevlpn5N2fv5MPInHk3kO7Q"
 }

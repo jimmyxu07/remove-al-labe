@@ -14,7 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-29 · Brand name is Remove AI Labels, not Remove Al Labe. — why: Owner required the red-boxed brand and every matching misspelling to read Remove AI Labels. (from dijiang:turn_c1c8d2f414544b0b9cb6)
 
 ## Open issues
 _(none yet)_

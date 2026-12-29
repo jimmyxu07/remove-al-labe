@@ -16,7 +16,7 @@ const primary = {
   // Chrome
   "chrome.skip": "Skip to content",
   "chrome.primaryNav": "Primary",
-  "chrome.home": "Remove Al Labe — start cleaning a file",
+  "chrome.home": "Remove AI Labels — start cleaning a file",
 
   // The metadata cleaner: input side
   "tool.aria": "AI label and metadata remover",

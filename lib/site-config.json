@@ -1122,5 +1122,13 @@
     ],
     "reviewPricing": true
   },
+  "analyticsTags": {
+    "ga4": "G-5JLYZ11FE3",
+    "clarity": "100o3a29rwa",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "removeailabel.site"
+    }
+  },
   "googleSiteVerification": "FNtWb-QY1PGThTc8dTAVAevlpn5N2fv5MPInHk3kO7Q"
 }

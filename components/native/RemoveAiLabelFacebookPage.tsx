@@ -12,6 +12,11 @@ import { MetadataCleaner } from "./MetadataCleaner";
 
 type Item = { title?: string; body?: string };
 type VariantSection = { id: string; title?: string; body?: string; items?: Item[] };
+
+/** A card body this long wraps under 45 characters in the two-column grid; it reads as a paragraph. */
+function readsAsParagraph(items: Item[]): boolean {
+  return items.some((it) => (it.body?.length ?? 0) > 90);
+}
 type FaqEntryJson = { question: string; answer: string };
 
 export default function RemoveAiLabelFacebookPage({ content, config }: NativeRouteProps) {
@@ -39,14 +44,25 @@ export default function RemoveAiLabelFacebookPage({ content, config }: NativeRou
                 {s.title ? <h2>{s.title}</h2> : null}
                 {s.body ? <div className="rl-prose">{inline(s.body)}</div> : null}
                 {s.items?.length ? (
-                  <Cards>
-                    {s.items.map((it) => (
-                      <article key={it.title ?? it.body}>
-                        {it.title ? <h3>{it.title}</h3> : null}
-                        {it.body ? <p>{inline(it.body)}</p> : null}
-                      </article>
-                    ))}
-                  </Cards>
+                  readsAsParagraph(s.items) ? (
+                    <div className="rl-prose">
+                      {s.items.map((it) => (
+                        <div key={it.title ?? it.body}>
+                          {it.title ? <h3>{it.title}</h3> : null}
+                          {it.body ? <p>{inline(it.body)}</p> : null}
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <Cards>
+                      {s.items.map((it) => (
+                        <article key={it.title ?? it.body}>
+                          {it.title ? <h3>{it.title}</h3> : null}
+                          {it.body ? <p>{inline(it.body)}</p> : null}
+                        </article>
+                      ))}
+                    </Cards>
+                  )
                 ) : null}
               </div>
             </section>

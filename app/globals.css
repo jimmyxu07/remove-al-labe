@@ -219,6 +219,14 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .rl-plan-reco{border:2px solid var(--accent)}
 .rl-plan h3{margin:0;font-size:20px}
 .rl-plan-body{max-width:62ch}
+
+/* Item galleries whose body is a paragraph, not a card note, sit on a
+   reading measure of 45–90 characters a line at 1440px. The kit's own
+   measure token (80ch) renders about 97 characters a line here, and a
+   container-width paragraph about 93; 62ch lands near 72, inside the
+   range. The two-column card grid holds about 35. */
+.rl-prose{max-inline-size:62ch}
+.ss-hero-intro > p:only-child{max-inline-size:62ch}
 .rl-pricebox{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 .rl-price{font-size:40px;font-weight:700;line-height:1;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
 .rl-per{color:var(--text-muted);font-size:15px}

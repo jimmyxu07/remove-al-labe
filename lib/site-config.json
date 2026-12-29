@@ -1125,6 +1125,7 @@
   "analyticsTags": {
     "ga4": "G-5JLYZ11FE3",
     "clarity": "100o3a29rwa",
+    "gtm": "GTM-MDLWG2T6",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "removeailabel.site"

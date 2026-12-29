@@ -265,10 +265,24 @@ export default {
         console.warn(`csp-route-unmapped:${routeKey} — withholding script-src (fail-open)`);
       }
     }
-    const policy = headers.get("Content-Security-Policy") ?? "";
-    if (/(^|;)\s*(connect-src|script-src|default-src)\s/i.test(policy) && (headers.get("Content-Type") ?? "").toLowerCase().includes("text/html")) {
+    // Production pages always name the analytics script and reporting hosts,
+    // even when script-src is not enforced. A header that only lists base-uri
+    // and frame-ancestors still needs an explicit script-src and connect-src
+    // or the owner's tags (gtm.js, gtag, Clarity, Plausible, the Cloudflare
+    // beacon) are the first thing a later default-src blocks. Preview keeps
+    // the tags unloaded and does not grow the header for them.
+    if (env.SHIPSITE_ENVIRONMENT === "production" && (headers.get("Content-Type") ?? "").toLowerCase().includes("text/html")) {
+      const policy = headers.get("Content-Security-Policy") ?? "";
       const manifest = await loadCspManifest(env, request.url);
-      headers.set("Content-Security-Policy", withMeasurementHosts(policy, Array.isArray(manifest?.hosts) ? manifest.hosts : []));
+      const extra = Array.isArray(manifest?.hosts) ? manifest.hosts : [];
+      let next = withMeasurementHosts(policy, extra);
+      if (!/(^|;)\s*script-src\s/i.test(next)) {
+        next = `${next}; script-src 'self' 'wasm-unsafe-eval' blob: ${[...MEASUREMENT_SCRIPT_HOSTS, ...extra.filter((host) => /^https:\/\/[a-z0-9*.-]+$/i.test(String(host)))].join(" ")}`.replace(/;\s*;/g, "; ").trim();
+      }
+      if (!/(^|;)\s*connect-src\s/i.test(next)) {
+        next = `${next}; connect-src 'self' ${MEASUREMENT_CONNECT_HOSTS.join(" ")}`.replace(/;\s*;/g, "; ").trim();
+      }
+      headers.set("Content-Security-Policy", next);
     }
     const status = permanentRedirectStatus(response.status);
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });

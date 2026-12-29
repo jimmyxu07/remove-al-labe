@@ -1111,6 +1111,8 @@
     }
   ],
   "footerNote": "Remove Al Labe is an independent site run by its owner and is not affiliated with Instagram, Facebook, Adobe or any AI tool vendor. Cleaning removes metadata from your file; it does not certify what a file contains. Files never leave your device.",
+  "attribution": false,
+  "contactEmail": "hello@removeailabel.site",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1120,6 +1122,5 @@
     ],
     "reviewPricing": true
   },
-  "attribution": false,
   "googleSiteVerification": "FNtWb-QY1PGThTc8dTAVAevlpn5N2fv5MPInHk3kO7Q"
 }

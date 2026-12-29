@@ -1119,5 +1119,7 @@
       "live_payment_keys"
     ],
     "reviewPricing": true
-  }
+  },
+  "attribution": false,
+  "googleSiteVerification": "FNtWb-QY1PGThTc8dTAVAevlpn5N2fv5MPInHk3kO7Q"
 }

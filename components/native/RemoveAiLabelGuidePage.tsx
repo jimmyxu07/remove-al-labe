@@ -13,7 +13,7 @@ type GuideSection = { id: string; title?: string; body?: string; items?: Item[] 
 type FaqEntryJson = { question: string; answer: string };
 type Cta = { label: string; href: string; primary?: boolean };
 
-export default function RemoveAiLabelGuidePage({ content, config }: NativeRouteProps) {
+export default function RemoveAiLabelGuidePage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const raw = content as unknown as {
     h1: string;
@@ -36,6 +36,11 @@ export default function RemoveAiLabelGuidePage({ content, config }: NativeRouteP
             <header className="ss-page-head">
               <h1 className="text-display">{raw.h1}</h1>
               <p className="ss-lede">{raw.heroText}</p>
+              {route.lastModified ? (
+                <p className="ss-small ss-muted">
+                  Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
+                </p>
+              ) : null}
               {primaryCta ? (
                 <p>
                   <a className="ss-primary" href={primaryCta.href}>

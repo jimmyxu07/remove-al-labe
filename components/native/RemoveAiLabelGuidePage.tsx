@@ -41,11 +41,6 @@ export default function RemoveAiLabelGuidePage({ route, content, config }: Nativ
             <header className="ss-page-head">
               <h1 className="text-display">{raw.h1}</h1>
               <p className="ss-lede">{raw.heroText}</p>
-              {route.lastModified ? (
-                <p className="ss-small ss-muted">
-                  Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
-                </p>
-              ) : null}
               {primaryCta ? (
                 <p>
                   <a className="ss-primary" href={primaryCta.href}>
@@ -55,6 +50,11 @@ export default function RemoveAiLabelGuidePage({ route, content, config }: Nativ
               ) : null}
             </header>
           </div>
+          {route.lastModified ? (
+            <p className="ss-small ss-muted">
+              Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
+            </p>
+          ) : null}
           {sections.map((s) => (
             <section key={s.id} id={s.id} className="ss-section">
               <div className="ss-container">

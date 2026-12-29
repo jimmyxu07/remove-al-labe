@@ -19,7 +19,7 @@ function readsAsParagraph(items: Item[]): boolean {
 }
 type FaqEntryJson = { question: string; answer: string };
 
-export default function RemoveAiLabelFacebookPage({ content, config }: NativeRouteProps) {
+export default function RemoveAiLabelFacebookPage({ content, config, route }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const raw = content as unknown as {
     h1: string;
@@ -38,6 +38,11 @@ export default function RemoveAiLabelFacebookPage({ content, config }: NativeRou
           <MetadataCleaner t={t} />
         </HeroTool>
         <div className="ss-lines">
+          {route.lastModified ? (
+            <p className="ss-small ss-muted">
+              Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
+            </p>
+          ) : null}
           {sections.map((s) => (
             <section key={s.id} id={s.id} className="ss-section">
               <div className="ss-container">

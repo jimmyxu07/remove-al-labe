@@ -46,11 +46,6 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
           <header className="ss-page-head">
             <h1>{raw.h1}</h1>
             <p className="ss-lede">{raw.heroText}</p>
-            {route.lastModified ? (
-              <p className="ss-small ss-muted">
-                Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
-              </p>
-            ) : null}
             {ctas.length > 0 ? (
               <p className="ss-cluster">
                 {ctas.map((cta) => (
@@ -63,6 +58,11 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
           </header>
         </div>
         </section>
+        {route.lastModified ? (
+          <p className="ss-small ss-muted">
+            Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
+          </p>
+        ) : null}
         <section className="ss-section" id="write">
           <div className="ss-container">
             <div className="rl-formcard">

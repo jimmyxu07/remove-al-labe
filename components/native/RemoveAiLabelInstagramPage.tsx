@@ -37,14 +37,12 @@ export default function RemoveAiLabelInstagramPage({ content, config, route }: N
         <HeroTool id="tool" title={raw.h1} intro={raw.heroText}>
           <MetadataCleaner t={t} />
         </HeroTool>
-        {route.lastModified ? (
-          <div className="ss-container">
-            <p className="ss-page-head ss-small ss-muted">
+        <div className="ss-lines">
+          {route.lastModified ? (
+            <p className="ss-small ss-muted">
               Last updated <time dateTime={route.lastModified}>{route.lastModified}</time>
             </p>
-          </div>
-        ) : null}
-        <div className="ss-lines">
+          ) : null}
           {sections.map((s) => (
             <section key={s.id} id={s.id} className="ss-section">
               <div className="ss-container">

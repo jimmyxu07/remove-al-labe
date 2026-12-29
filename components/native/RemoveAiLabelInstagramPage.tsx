@@ -13,9 +13,9 @@ import { MetadataCleaner } from "./MetadataCleaner";
 type Item = { title?: string; body?: string };
 type VariantSection = { id: string; title?: string; body?: string; items?: Item[] };
 
-/** A card body this long wraps under 45 characters in the two-column grid; it reads as a paragraph. */
+/** A card body longer than 40 characters wraps under 45 characters in the two-column grid; it reads as a paragraph. */
 function readsAsParagraph(items: Item[]): boolean {
-  return items.some((it) => (it.body?.length ?? 0) > 90);
+  return items.some((it) => (it.body?.length ?? 0) > 40);
 }
 type FaqEntryJson = { question: string; answer: string };
 
